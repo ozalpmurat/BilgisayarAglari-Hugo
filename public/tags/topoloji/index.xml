@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Topoloji on My New Hugo Site</title>
+    <link>http://localhost:1313/tags/topoloji/</link>
+    <description>Recent content in Topoloji on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 06 Jun 2024 00:00:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/topoloji/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Topolojiler</title>
+      <link>http://localhost:1313/b02/02-topolojiler/</link>
+      <pubDate>Thu, 06 Jun 2024 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/b02/02-topolojiler/</guid>
+      <description>&lt;h1 id=&#34;ağ-topolojileri&#34;&gt;Ağ Topolojileri&lt;/h1&gt;&#xA;&lt;p&gt;Ağ topolojisi, bir ağı oluşturan cihazların fiziksel ve mantıksal yerleşim biçimidir. Bu bölümde çokça bilinen fiziksel ağ topolojilerini inceleyeceğiz.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;images/B02-Topolojiler.jpg&#34; alt=&#34;Topolojiler&#34;&gt;&lt;br&gt;&#xA;&lt;em&gt;Görsel kaynağı: &lt;a href=&#34;https://www.dnsstuff.com/what-is-network-topology&#34;&gt;https://www.dnsstuff.com/what-is-network-topology&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;!!! note&#xA;&amp;ldquo;Ağ topolojisi&amp;rdquo; kavramını her kullandığımızda, bilgisayar ağlarından bahsettiğimizi unutmayalım. Bilgisayar ağlarının dışında da ağ sistemleri bulunmaktadır ve bunlar farklı topolojiler kullanıyor olabilirler.&lt;/p&gt;&#xA;&lt;h2 id=&#34;doğrusal-bus-topoloji&#34;&gt;Doğrusal (Bus) Topoloji&lt;/h2&gt;&#xA;&lt;p&gt;Doğrusal bir hat üzerinde bilgisayarların T konnektörlerle bağlanması&#xA;şeklinde kurulur. Hattın her iki ucunda sonlandırıcı kullanmak&#xA;zorunludur. Koaksiyel kablo kullanılır. Ağın herhangi bir noktasında&#xA;arıza olması durumunda ağın tamamı çöker. Ağdaki veri trafiği tüm uçlara&#xA;gider. Herkes herkesin trafiğini görebilir. Bu yüzden çok fazla&#xA;&lt;strong&gt;çakışma (collision)&lt;/strong&gt; olur.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

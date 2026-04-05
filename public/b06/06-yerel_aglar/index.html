@@ -1,0 +1,582 @@
+
+
+<!DOCTYPE html>
+<html lang="en" itemscope itemtype="http://schema.org/WebPage">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+ 
+
+
+      <title>Yerel Ağlar - LAN/VLAN - </title>
+
+  <meta name="description" content="Yerel Ağlar - LAN/VLAN
+Ethernet Protokolü
+İlk kez Intel ve Xerox firmaları tarafından geliştirilmiştir. Daha sonra
+IEEE (Institue of Electrical and Electronical Engineering) tarafından 802.3 ismi ile standartlaştırılmıştır.
+İsimlendirmeler
+
+10 Base 2: 10 sayısı 10 Mb/s’yi ifade eder. &ldquo;Base&rdquo; sözcüğü temel
+bandı ifade eder. En sondaki kablo türüdür. 2 olduğunda ince (thin)
+koaksiyel kablo ile ~200 metre sınırını belirtir.
+10 Base 5: Sondaki 5 Kalın(thick) koaksiyel kablo olduğunu
+belirtir.
+10 Base T: &ldquo;T&rdquo; harfi, bükümlü çift kablo olduğunu ifade eder.
+100 Base TX: Fast Ethernet Cat-5 kablo kullanılır.
+100 Base FX: F harfi Fiberoptik Kablo kullanıldığını belirtir.
+1000 Base T: Gigabit bükümlü çift kablo.
+1000 Base LX: L long kısaltmasıdır. SM FO kablolar kullanılır. Uzak
+mesafelerde tercih edilir. En önemli dezavantajı maliyetlerin SX’e göre
+fazla olmasıdır.
+1000 Base SX: MM FO kablolar kullanılır.Kısa mesafeleri
+destekler. Ekipmanları daha ucuzdur.
+
+MAC Adresi
+Yerel ağlarda haberleşmeyi sağlayan ethernet çerçevesinde(frame) 48
+bitlik adres kullanılır. MAC adresi 16’lık sayı sisteminde 12 tane
+karakter ile gösterilir.
+
+Görsel kaynağı: https://tecadmin.net/media-access-control-address/"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "My New Hugo Site",
+  "url": "http://localhost:1313/",
+  "@id": "http://localhost:1313/#website"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name":  null ,
+  "@id": "http://localhost:1313/#organization",
+  "url": "http://localhost:1313/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Yerel Ağlar - LAN/VLAN",
+  "@id": "http://localhost:1313/b06/06-yerel_aglar/",
+  "url": "http://localhost:1313/b06/06-yerel_aglar/",
+  "breadcrumb": {
+    "@id": "http://localhost:1313/b06/06-yerel_aglar/#breadcrumb"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@id": "http://localhost:1313/b06/06-yerel_aglar/#breadcrumb",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "item": "http://localhost:1313/",
+      "name": "Home",
+      "position": 1
+    },
+    {
+      "@type": "ListItem",
+      "item": "http://localhost:1313/b06/",
+      "name": "B06s",
+      "position": 2
+    },
+    {
+      "@type": "ListItem",
+      "item": "http://localhost:1313/b06/06-yerel_aglar/",
+      "name": "Yerel Ağlar - LAN/VLAN",
+      "position": 3
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "http://localhost:1313/b06/06-yerel_aglar/#article",
+  "isPartOf": {
+    "@id": "http://localhost:1313/b06/06-yerel_aglar/"
+  },
+  "author": {
+    "name": "",
+    "url": "http://localhost:1313/",
+    "@id": "http://localhost:1313/#author"
+  },
+  "headline": "Yerel Ağlar - LAN/VLAN",
+  "description": "Yerel Ağlar - LAN\/VLAN Ethernet Protokolü İlk kez Intel ve Xerox firmaları tarafından geliştirilmiştir. Daha sonra IEEE (Institue of Electrical and Electronical Engineering) tarafından 802.3 ismi ile standartlaştırılmıştır.\nİsimlendirmeler\n10 Base 2: 10 sayısı 10 Mb\/s’yi ifade eder. \u0026ldquo;Base\u0026rdquo; sözcüğü temel bandı ifade eder. En sondaki kablo türüdür. 2 olduğunda ince (thin) koaksiyel kablo ile ~200 metre sınırını belirtir. 10 Base 5: Sondaki 5 Kalın(thick) koaksiyel kablo olduğunu belirtir. 10 Base T: \u0026ldquo;T\u0026rdquo; harfi, bükümlü çift kablo olduğunu ifade eder. 100 Base TX: Fast Ethernet Cat-5 kablo kullanılır. 100 Base FX: F harfi Fiberoptik Kablo kullanıldığını belirtir. 1000 Base T: Gigabit bükümlü çift kablo. 1000 Base LX: L long kısaltmasıdır. SM FO kablolar kullanılır. Uzak mesafelerde tercih edilir. En önemli dezavantajı maliyetlerin SX’e göre fazla olmasıdır. 1000 Base SX: MM FO kablolar kullanılır.Kısa mesafeleri destekler. Ekipmanları daha ucuzdur. MAC Adresi Yerel ağlarda haberleşmeyi sağlayan ethernet çerçevesinde(frame) 48 bitlik adres kullanılır. MAC adresi 16’lık sayı sisteminde 12 tane karakter ile gösterilir. Görsel kaynağı: https:\/\/tecadmin.net\/media-access-control-address\/\n",
+  "inLanguage": "en",
+  "wordCount":  1380 ,
+  "timeRequired": "PT7M",
+  "dateCreated": "2025-03-17T00:00:00+03:00",
+  "datePublished": "2025-03-17T00:00:00+03:00",
+  "dateModified": "2025-03-17T00:00:00+03:00",
+  "keywords": [ "ağ, lan, vlan" ],
+  "mainEntityOfPage": {
+    "@id": "http://localhost:1313/b06/06-yerel_aglar/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "http://localhost:1313/",
+    "logo": {
+        "@type": "ImageObject",
+        "url": "http://localhost:1313/",
+        "height": 60 ,
+        "width": 60
+    }
+  }
+}
+</script>
+
+
+
+<meta property="og:title" content="Yerel Ağlar - LAN/VLAN" />
+<meta property="og:description" content="Yerel Ağlar - LAN/VLAN
+Ethernet Protokolü
+İlk kez Intel ve Xerox firmaları tarafından geliştirilmiştir. Daha sonra
+IEEE (Institue of Electrical and Electronical Engineering) tarafından 802.3 ismi ile standartlaştırılmıştır.
+İsimlendirmeler
+
+10 Base 2: 10 sayısı 10 Mb/s’yi ifade eder. &ldquo;Base&rdquo; sözcüğü temel
+bandı ifade eder. En sondaki kablo türüdür. 2 olduğunda ince (thin)
+koaksiyel kablo ile ~200 metre sınırını belirtir.
+10 Base 5: Sondaki 5 Kalın(thick) koaksiyel kablo olduğunu
+belirtir.
+10 Base T: &ldquo;T&rdquo; harfi, bükümlü çift kablo olduğunu ifade eder.
+100 Base TX: Fast Ethernet Cat-5 kablo kullanılır.
+100 Base FX: F harfi Fiberoptik Kablo kullanıldığını belirtir.
+1000 Base T: Gigabit bükümlü çift kablo.
+1000 Base LX: L long kısaltmasıdır. SM FO kablolar kullanılır. Uzak
+mesafelerde tercih edilir. En önemli dezavantajı maliyetlerin SX’e göre
+fazla olmasıdır.
+1000 Base SX: MM FO kablolar kullanılır.Kısa mesafeleri
+destekler. Ekipmanları daha ucuzdur.
+
+MAC Adresi
+Yerel ağlarda haberleşmeyi sağlayan ethernet çerçevesinde(frame) 48
+bitlik adres kullanılır. MAC adresi 16’lık sayı sisteminde 12 tane
+karakter ile gösterilir.
+
+Görsel kaynağı: https://tecadmin.net/media-access-control-address/" />
+<meta property="og:url" content="http://localhost:1313/b06/06-yerel_aglar/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="My New Hugo Site" />
+
+  <meta name="twitter:title" content="Yerel Ağlar - LAN/VLAN" />
+  <meta name="twitter:description" content="Yerel Ağlar - LAN/VLAN
+Ethernet Protokolü
+İlk kez Intel ve Xerox firmaları tarafından geliştirilmiştir. Daha sonra
+IEEE (Institue of Electrical and Electronical Engineering) tarafından 802.3 ismi ile …">
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="generator" content="Hugo 0.159.2">
+  <link rel="alternate" href="http://localhost:1313/index.xml" type="application/rss+xml" title="My New Hugo Site"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" integrity="sha384-5TcZemv2l/9On385z///+d7MSYlvIEw9FuZTIdZ14vJLqWphw7e7ZPuOiCHJcFCP" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/brands.css" integrity="sha384-+eXGm6TmVoCZR1gX03US+L++L2mJIfOvp2X0+luTuEktXaF5F+e3zn0sO0HBvOyT" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/fontawesome.css" integrity="sha384-B5nyPZa7e84uCJEYHtevCdVYtQosWsbDSRtq3cy/jeSVtQW05GL8CKXO7waXsjPK" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/regular.css" integrity="sha384-V71z/A/p/DGaZAryHhiSXRQj8HdQmK2nBgL2bX23MGD+h6ZKpyxOO76f5eSXmIaj" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/solid.css" integrity="sha384-1IIShlrK5iYgvS7OAgIH3prz4RAFP7hHZ2MaLIb9l3+trFwwnw/NdCWcUHlymZDU" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/svg.css" integrity="sha384-iBa7uugTOHXqQ2ngvDYJyKrPPQbd9n2P3EQe+o/0+HZe5TNvV+LO5X0lLLUrXLHP" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/svg-with-js.css" integrity="sha384-STWnS5AGz6M2YxsnGAd536EqcE2y+ktGovMMuhtXLsCBtl7lujeQj2eN4eDxa57x" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/v4-font-face.css" integrity="sha384-fH83IkgQi7kturzlxpXfNdsR8aUOcqj5HUORRVnSvJgObZkIw6aqKAaQx20IWyB/" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/v4-shims.css" integrity="sha384-cCODJHSivNBsaHei/8LC0HUD58kToSbDU+xT7Rs51BO1v/IvgT/uM0W6xMoUqKfn" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/v5-font-face.css" integrity="sha384-atSdF89mIn15dv+o2LKkDM6mCh3hwh6A7mwZ6F2it/kenqZbMu+QW/ye1OG4XSWV" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous"><link rel="stylesheet" href="http://localhost:1313/css/main.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" /><link rel="stylesheet" href="http://localhost:1313/css/syntax.css" /><link rel="stylesheet" href="http://localhost:1313/css/codeblock.css" /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe.min.css" integrity="sha384-h/L2W9KefUClHWaty3SLE5F/qvc4djlyR4qY3NUV5HGQBBW7stbcfff1+I/vmsHh" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/default-skin/default-skin.min.css" integrity="sha384-iD0dNku6PYSIQLyfTOpB06F2KCZJAKLOThS5HRe8b3ibhdEQ6eKsFf/EeFxdOt5R" crossorigin="anonymous">
+
+  </head>
+  <body>
+    <nav class="navbar navbar-default navbar-fixed-top navbar-custom">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#main-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="http://localhost:1313/">My New Hugo Site</a>
+    </div>
+
+    <div class="collapse navbar-collapse" id="main-navbar">
+      <ul class="nav navbar-nav navbar-right">
+        
+
+        
+
+        
+      </ul>
+    </div>
+
+    
+
+  </div>
+</nav>
+
+
+
+
+    
+
+
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+<div class="pswp__bg"></div>
+
+<div class="pswp__scroll-wrap">
+    
+    <div class="pswp__container">
+      <div class="pswp__item"></div>
+      <div class="pswp__item"></div>
+      <div class="pswp__item"></div>
+    </div>
+    
+    <div class="pswp__ui pswp__ui--hidden">
+    <div class="pswp__top-bar">
+      
+      <div class="pswp__counter"></div>
+      <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+      <button class="pswp__button pswp__button--share" title="Share"></button>
+      <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+      <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+      
+      
+      <div class="pswp__preloader">
+        <div class="pswp__preloader__icn">
+          <div class="pswp__preloader__cut">
+            <div class="pswp__preloader__donut"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+      <div class="pswp__share-tooltip"></div>
+    </div>
+    <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+    </button>
+    <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+    </button>
+    <div class="pswp__caption">
+      <div class="pswp__caption__center"></div>
+    </div>
+    </div>
+    </div>
+</div>
+
+
+  
+  
+  
+
+
+
+
+
+
+  
+
+  <header class="header-section ">
+    
+    
+    <div class="intro-header no-img">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+            <div class="b06-heading">
+              
+                <h1>Yerel Ağlar - LAN/VLAN</h1>
+              
+              
+                <hr class="small">
+              
+              
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+  </header>
+
+
+    
+<div class="container" role="main">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+      <article role="main" class="blog-post">
+        <h1 id="yerel-ağlar---lanvlan">Yerel Ağlar - LAN/VLAN</h1>
+<h2 id="ethernet-protokolü">Ethernet Protokolü</h2>
+<p>İlk kez Intel ve Xerox firmaları tarafından geliştirilmiştir. Daha sonra
+IEEE (Institue of Electrical and Electronical Engineering) tarafından 802.3 ismi ile standartlaştırılmıştır.</p>
+<p><strong>İsimlendirmeler</strong></p>
+<ul>
+<li>10 Base 2: 10 sayısı 10 Mb/s’yi ifade eder. &ldquo;Base&rdquo; sözcüğü temel
+bandı ifade eder. En sondaki kablo türüdür. 2 olduğunda ince (thin)
+koaksiyel kablo ile ~200 metre sınırını belirtir.</li>
+<li>10 Base 5: Sondaki 5 Kalın(thick) koaksiyel kablo olduğunu
+belirtir.</li>
+<li>10 Base T: &ldquo;T&rdquo; harfi, bükümlü çift kablo olduğunu ifade eder.</li>
+<li>100 Base TX: Fast Ethernet Cat-5 kablo kullanılır.</li>
+<li>100 Base FX: F harfi Fiberoptik Kablo kullanıldığını belirtir.</li>
+<li>1000 Base T: Gigabit bükümlü çift kablo.</li>
+<li>1000 Base LX: L long kısaltmasıdır. SM FO kablolar kullanılır. Uzak
+mesafelerde tercih edilir. En önemli dezavantajı maliyetlerin SX’e göre
+fazla olmasıdır.</li>
+<li>1000 Base SX: MM FO kablolar kullanılır.Kısa mesafeleri
+destekler. Ekipmanları daha ucuzdur.</li>
+</ul>
+<h2 id="mac-adresi">MAC Adresi</h2>
+<p>Yerel ağlarda haberleşmeyi sağlayan ethernet çerçevesinde(frame) 48
+bitlik adres kullanılır. MAC adresi 16’lık sayı sisteminde 12 tane
+karakter ile gösterilir.
+<img src="images/B06-MAC_AdresiNedir.png" alt="MAC adresi"><br>
+<em>Görsel kaynağı: <a href="https://tecadmin.net/media-access-control-address/">https://tecadmin.net/media-access-control-address/</a></em></p>
+<p>İlk 6 karakter (ilk 24 bit) üretici kodunu (OUI), son 6 karakter ise seri numarasını belirtir. Bir üretici aynı MAC adresini birden fazla karta veremez. Dolayısıyla -<em>teorik olarak</em>- MAC adresleri dünyada tektir (<em>uniq</em>).</p>
+<p>!!! note &ldquo;GSM ile benzerlik&rdquo;
+Telefon sistemindeki IMEI numarası ile GSM numarası arasındaki ilişkinin benzeri, MAC adresi ile IP adresi arasında da vardır.</p>
+<p>!!! warning &ldquo;Dikkat&rdquo;
+Birden fazla aynı MAC adresi aynı ağ üzerinde (LAN / VLAN) olmamalıdır.</p>
+<p><img src="images/B06-MAC_adresi_Windows.png" alt="Mac adresi öğrenme"><br>
+*Görsel kaynağı: <a href="https://uknowit.uwgb.edu/page.php?id=28810/">https://uknowit.uwgb.edu/page.php?id=28810/</a></p>
+<h2 id="arp">ARP</h2>
+<p>&ldquo;Adres Çözümleme Protokolü&rdquo; anlamındadır. İkinci katmanda çalışır. Ağdaki Bilgisayarların MAC adreslerini öğrenmek ve bu cihazdaki ARP tablosunu güncellemek en temel görevidir.</p>
+<p>Ağa yeni bağlanan cihaz IP adresi henüz olmadığından yayın mesajı göndererek IP adresi ister. Anahtarlarda tutulan IP ve MAC adreslerinin tablosuna &ldquo;ARP tablosu&rdquo; denir. ARP Tablosu dinamik olarak güncellenir ancak istenirse elle düzenleme ya da statik kayıt işlemi yapılabilir.</p>
+<p>Anahtarların MAC tablosu ve ARP tablosunu nasıl güncellediği aşağıdaki görselde görülmektedir.</p>
+<p><img src="images/B06-ARP_Calismasi-yatay.png" alt="ARP nasıl çalışır"><br>
+<em>Görsel kaynağı: <a href="https://community.fs.com/article/switch-mac-address-whats-it-and-how-does-it-work.html">https://community.fs.com/article/switch-mac-address-whats-it-and-how-does-it-work.html</a></em></p>
+<p>!!! Question &ldquo;Soru&rdquo;
+ARP tablosunda &ldquo;statik kayıt ekleme özelliği&rdquo; ne işe yarar?</p>
+<h2 id="yayın-adresi-broadcast-address">Yayın Adresi (Broadcast Address)</h2>
+<p>Tüm yerel ağı temsil eden adrese <strong>yayın adresi</strong> denir. Bu adrese gönderilen veri, ağdaki tüm cihazlara aynı anda ulaştırılır. İkinci veya üçüncü katmanda yayın mesajı gönderilebilir.</p>
+<p>İkinci katmanda yayın adresi göndermek için çerçevedeki hedef MAC adresi kısmında tüm bitler 1 yapılır. Dolayısıyla hedef adresi FF:FF:FF:FF:FF:FF olmuş olur.</p>
+<p>Üçüncü katmanda yayın mesajı gönderebilmek için, hedef IP adresi kısmına o ağın son (en büyük) IP adresi yazılmalıdır. Üçüncü katmandaki yayın mesajları, sonraki bölümde detaylı incelenecektir.</p>
+<h2 id="yayın-alanı">Yayın Alanı</h2>
+<p>Bir yayın paketi gönderildiğinde, bunu alabilen tüm cihazlar aynı yayın alanındadır. Yayın alanı içindeki bilgisayarlar ikinci katmanda MAC adresleriyle haberleşebilirler. <strong>Bu bilgisayarlar aynı ağdadır</strong>.</p>
+<p>!!! note &ldquo;Yayın alanı, ağ geçidinde biter&rdquo;
+Bir bilgisayar kendi yayın alanında olmayan başka bir bilgisayarla  haberleşmek için &ldquo;ağ geçidinden&rdquo; geçmek zorundadır.</p>
+<h2 id="çarpışma-çakışma-alanı">Çarpışma (çakışma) Alanı</h2>
+<p>Aynı çarpışma alanındaki bilgisayarlar birbirine gelen her paketi görürler, ancak sadece kendi MAC adreslerine gelen her paketi işleme alırlar. Bir yayın alanı içerisinde bir veya birden fazla çarpışma alanı bulunabilir. Çarpışma alanı aynı anda sadece bir PC tarafından kullanılabilir. İki PC aynı anda veri göndermek isterse çarpışma(collision) oluşur. Adını buradan alır.</p>
+<p>!!! note &ldquo;Çarpışma alanı&rdquo;
+Çarpışma alanı istenmeyen bir durumdur. HUB&rsquo;lar çarpışma alanına sebep olur.</p>
+<h3 id="örnek-1">Örnek 1</h3>
+<p>Aşağıdaki soruları görsele göre cevaplayın:</p>
+<ol>
+<li>Kaç tane yayın alanı vardır?</li>
+<li>Kaç tane çarpışma alanı vardır?</li>
+<li>Her çarpışma alanında kaç tane bilgisayar vardır?</li>
+<li>Her yayın alanında kaç tane bilgisayar vardır?</li>
+</ol>
+<p><img src="images/B06-Yayin_Carpisma_Alani.png" alt="Yayın ve çarpışma alanı">{width=500}</p>
+<h3 id="örnek-2">Örnek 2</h3>
+<p>Aşağıdaki soruları görsele göre cevaplayın:</p>
+<ol>
+<li>A ile B aynı anda veri gönderebilir mi?</li>
+<li>B ile C aynı anda veri gönderebilir mi?</li>
+<li>C yayın mesajı gönderdiğinde tüm PC’lere gider mi?</li>
+<li>B ile C aynı arasındaki trafiği E görür mü?</li>
+<li>B ile C aynı arasındaki trafiği F görür mü?</li>
+</ol>
+<p><img src="images/B06-Yayin_Carpisma_Alani_2.png" alt="Yayın ve çarpışma alanı"></p>
+<h2 id="anahtarların-kapasitesi">Anahtarların Kapasitesi</h2>
+<p>Anahtar üzerinde pc’lerin haricinde dış dünya ile iletişim kurmak için
+bağlantı yapılan porta &ldquo;<strong>uplink</strong>&rdquo; portu denir. Anahtarın bilgisayara
+bağlanan normal portlarına &ldquo;<strong>access port</strong>&rdquo; denir. Bazı anahtarların tüm portları aynı kapasitede iken, bazı anahtarlarda ise uplink portları daha yüksek kapasiteli olur.</p>
+<p>Anahtarın aynı anda çevirebileceği trafik miktarına &ldquo;<strong>backplane kapasitesi</strong>&rdquo; ya da &ldquo;<strong>anahtarlama kapasitesi</strong> (switching capacity)&rdquo; denir.</p>
+<p>Bir anahtarın veri iletim performansını belirleyen en önemli faktörlerden biri de &ldquo;<strong>throughput</strong>&rdquo; olup, anahtarın belirli bir süre içinde iletebileceği maksimum veri miktarını ifade eder.</p>
+<h2 id="ağ-geçidi-gateway">Ağ Geçidi (gateway)</h2>
+<p>Bir ağdaki bilgisayarlar, kendi ağı dışındaki ağlara gidebilmek için ağ geçidinden geçmek zorundadır. Başka bir deyişle; &ldquo;ağ geçidi, bir ağın dışarı açılan kapısıdır&rdquo;. Sıradan bir PC, 3.katman(L3) anahtar, yönlendirici veya özel üretilmiş donanımlar ağ geçidi görevi yapabilir. Hatta cep telefonumuzun internet bağlantısını bilgisayarımıza paylaştırdığımızda, cep telefonumuz, bilgisayar için bir &ldquo;ağ geçidi&rdquo; olmaktadır.</p>
+<p>Bazı ağ geçitleri, üzerindeki ağ arayüzüne(interface) bağlı olarak ethernet, Frame Relay, ATM, PPPoE gibi protokolleri kullanılabilme özelliğine sahip olduğundan bazı kaynaklarda <em>protokol çevirici</em> olarak adlandırılır.</p>
+<p>Önceden bahsedildiği gibi, anahtarlar çarpışma alanını geçirmezler ancak yayın trafiğini geçirirler. İçerisinde çok faza bilgisayar bulunan yerel ağlarda yayın paketlerin çokluğu, ağı hantallaştırabilir. Bu nedenle LAN’ları birden fazla alt ağlara bölmek performansı arttıracaktır.</p>
+<p><strong>Örnek yayın mesajları:</strong></p>
+<ul>
+<li>IPV4 - IPV6 keşif mesajları</li>
+<li>Komşuluk mesajları</li>
+<li>Donanım keşif mesajları</li>
+<li>IP alma (DHCP)mesajları</li>
+<li>Virüs (solucan) gibi kötü yazılımlar</li>
+</ul>
+<h2 id="ağları-bölmenin-faydaları">Ağları bölmenin faydaları</h2>
+<ol>
+<li><strong>İşletme Kolaylığı</strong>: Ağlar küçük olduğunda sorunu çözmek
+kolaylaşır. Ağ isimleri, IP grupları ve kullanım yerleri eşleştirilerek hiyerarşik sistemler oluşturulabilir.</li>
+<li><strong>PC sayısını azaltmak</strong>: Her bir ağdaki PC sayısını azaltarak yayın
+alanını daraltmak, fazlalık yayın mesajlarını azaltmak ve performansı arttırmak</li>
+<li><strong>Güvenlik</strong>: Birbirine erişimi kısıtlanması gereken ağlar arasında
+erişim denetim listeleri (Access Control List ~ ACL) oluşturularak
+erişim kısıtlanabilir.</li>
+</ol>
+<h2 id="alt-ağa-bölme-yöntemleri">Alt Ağa Bölme Yöntemleri</h2>
+<p><strong>Klasik yöntem</strong>de her bir ağ için bir fiziksel bir ağ geçidi kullanılması zorunludur. Dolayısıyla cihazların ve iletim ortamlarının sınırları en önemli kısıtlardır.</p>
+<p>Bir <strong>VLAN yapısı</strong>nda ise fiziksel bir müdahale olmadan, hatta uzaktan bağlanarak ağ istenilen şekilde özelleştirilebilir.</p>
+<p><img src="images/B06-geleneksel_vs_vlan_bolme.png" alt="IEEE 802.1">
+<em>Görsel kaynağı: <a href="https://www.ws.afnog.org/afnog2011/sie/250-vlans/vlans.pdf">https://www.ws.afnog.org/afnog2011/sie/250-vlans/vlans.pdf</a></em></p>
+<p><strong>VLAN (Sanal ağ) kullanmanın avantajları</strong></p>
+<ul>
+<li>Farklı anahtarlar üzerindeki bilgisayarlar aynı ağda olabilir.</li>
+<li>Aynı anahtarda birden fazla farklı ağ (VLAN) olabilir.</li>
+<li>Ağlarda değişiklik yapmak için fiziksel değişiklik yapmaya gerek yoktur. Uzaktan dahi kolayca yapılabilir.</li>
+</ul>
+<p><img src="B06-vlan_bolme_ve_yonlendirme.png" alt="VLAN&rsquo;lar ve yönlendirme"><br>
+<em>Görsel kaynağı: <a href="https://www.ws.afnog.org/afnog2011/sie/250-vlans/vlans.pdf">https://www.ws.afnog.org/afnog2011/sie/250-vlans/vlans.pdf</a></em></p>
+<h2 id="vlan-anahtarlar">VLAN Anahtarlar</h2>
+<p>Üzerinde sanal ağlar tanımlanabilen anahtarlardır. Aynı zamanda ayarlanabilir anahtarlardır. Bu nedenle yönetilebilir anahtarlar da denmektedir. VLAN anahtarın üzerindeki portlar gruplandırılarak birden çok sanal ağ oluşturulabilir.
+<img src="images/B06-VLAN_Anahtar.png" alt="VLAN Anahtar"><br>
+<em>Görsel kaynağı: <a href="https://www.practicalnetworking.net/stand-alone/routing-between-vlans/">https://www.practicalnetworking.net/stand-alone/routing-between-vlans/</a></em></p>
+<p>Her bir sanal anahtar, ayrı bir ağ gibi çalıştırılabilir. Bu sanal ağlara &ldquo;VLAN&rdquo; (Virtual LAN ~ Sanal Ağ) denir. Her bir VLAN’ın kendine özel VLAN-ID  isminde bir tanımlayıcı numarası olur. Anahtarların fiziksel portları, VLAN ID’ler ile eşleştirilerek ağlar düzenlenir.</p>
+<p>!!! info
+Aynı VLAN numarasına sahip portlar aynı sanal ağa aittir.</p>
+<p>Bazı durumlarda VLAN yapılandırılması portlardan ve fiziksel bağlantılardan bağımsız olarak yapılabilir. Örneğin PC’nin MAC adreslerine göre, protokole göre (IP telefon gibi), kullanıcı kimlik doğrulama yöntemine göre (parola, parmak izi, vb.) VLAN ataması yapılabilir. VLAN anahtarlar üzerinde birden fazla sanal ağ oluşturulursa bu alt ağlar arasında trafiğin yönlendirilmesi gerekmektedir. Bu yönlendirme işlemi anahtarın kendi üzerinde veya ayrı bir yönlendirici cihazla yapmak mümkündür.</p>
+<p><img src="images/B06-InterVLAN_Routing.png" alt="VLAN arası yönlendirme"><br>
+<em>Görsel kaynağı: <a href="https://www.youtube.com/watch?v=SPloaasxkMQ">https://www.youtube.com/watch?v=SPloaasxkMQ</a></em></p>
+<p><img src="images/B06-L2veyaL3_Anahtar.png" alt="L2 veya L3 anahtar tercihi"><br>
+<em>Görsel kaynağı: <a href="https://www.qsfptek.com/qt-news/how-to-choose-best-aggregation-switch.html">https://www.qsfptek.com/qt-news/how-to-choose-best-aggregation-switch.html</a></em></p>
+<p>Anahtar üzerinde yönlendirme yapılacaksa 3 katmanda(L3) çakıştırılacak
+bir anahtar kullanılmalıdır.
+<img src="images/B06-Anahtar_L2_L3.png" alt="2. ve 3. katman anahtarlar"><br>
+*Görsel kaynağı: <a href="https://planetechusa.com/layer-2-vs-layer-3-switches">https://planetechusa.com/layer-2-vs-layer-3-switches</a></p>
+<h2 id="ieee-8021q-vlan-protokolü">IEEE 8021.Q VLAN protokolü</h2>
+<p><strong>Dot1q</strong> olarak ta bilinir. Ethernet protokolü ilk tasarlandığında VLAN ihtiyacı yoktu. 1998 yılında yayınlanan 802.1q protokolü ile Ethernet protokolü VLAN farkındalığı kazandı.
+<img src="images/B06-Dot1q_frame.png" alt="IEEE 802.1"><br>
+<em>Görsel kaynağı: <a href="https://www.ictshore.com/free-ccna-course/vlans-configuration-cisco-switch/">https://www.ictshore.com/free-ccna-course/vlans-configuration-cisco-switch/</a></em></p>
+<p><strong>trunk (tagged) port:</strong> Anahtarın herhangi bir portundan birden fazla VLAN taşınması gerekiyorsa o port trunk olarak yapılandırılmalıdır. Aynı zamanda bu bağlantıya da &ldquo;trunk&rdquo; denir. Genellikle iki anahtar arasında kullanılır ancak ihtiyaca göre 1 bilgisayara bile trunk bağlantı verilebilir. Anahtarlar, bu portta gelen-giden trafiklere bakarak başlık bilgisindeki trafiğin ilgili VLAN&rsquo;a gitmesini sağlar.</p>
+<p><strong>acces (untagged) port:</strong> Bu portta VLAN etiketleri olmaz. Anahtar üzerinde config yapılarak, bu porttan gelen-giden tüm trafiğin belirli bir VLAN&rsquo;a gitmesi sağlanır.
+<img src="images/B06-trunk_access.png" alt="Trunk ve Access portlar"><br>
+<em>Görsel kaynağı: <a href="https://networklessons.com/switching/802-1q-encapsulation-explained">https://networklessons.com/switching/802-1q-encapsulation-explained</a></em></p>
+<p>Cisco firması <code>trunk/access</code> sözcüklerini kullanırken diğer üreticiler genellikle <code>tagged/untagged</code> sözcüklerini tercih etmektedir.</p>
+<h2 id="anahtar-kullanım-mimarisi">Anahtar Kullanım Mimarisi</h2>
+<p><img src="images/B06-AnahtarMimarisi.png" alt="Anahtar Mimarisi"><br>
+<em>Görsel kaynağı: <a href="https://blog.router-switch.com/2014/04/network-design-with-examples-core-and-distribution/">https://blog.router-switch.com/2014/04/network-design-with-examples-core-and-distribution/</a></em></p>
+<ol>
+<li>
+<p><strong>OMURGA(CORE)</strong><br>
+Üçüncü katman veya daha üstü anahtar kullanılır.Genellikle tüm VLANlar
+burada oluşturulur.Ağın tüm yönlendirme yükü bunun üzerindedir.Bu nedenle
+genellikle yedekli kullanır.Performansı çok fazladır.Binalar arası
+bağlantıyı sağlamak için kullanılır.Bu nedenle çok sayıda fiberoptik
+port sergilerler.Modüler yapıdadırlar,yani port sayıları ve türleri
+modüler halinde takılıp çıkartılabilir. Modüllerin takıldığı yere &ldquo;şase&rdquo;
+denir.Fiziksel olarak çok yer kaplarlar ve pahalıdırlar.<br>
+<img src="images/B06-AnahtarOmurga.png" alt="Alt text"><br>
+<em>Görsel kaynağı: <a href="https://thenetworkinstallers.com/blog/fiber-optic-installation-process/">https://thenetworkinstallers.com/blog/fiber-optic-installation-process/</a></em></p>
+</li>
+<li>
+<p><strong>Dağıtım(Distrubution)Katmanı</strong><br>
+Omurga anahtarında bağlı olan ve binaların içerisinde küçük bir omurga
+gibi düşünebileceğimiz anahtarlardır. Omurga anahtarına göre daha
+ucuzdur.L2 veya L3 olabilir.</p>
+</li>
+<li>
+<p><strong>KENAR</strong><br>
+Son kullanıcı cihazlarının bağlandığı anahtarlardır. Bu nedenle
+özel görevleri olabilir.<br>
+İhtiyaca göre:</p>
+</li>
+</ol>
+<ul>
+<li>802.1x(Kimlik Doğrulama)</li>
+<li>PoE(802.3aaf) Enerji göndermek için kullanılır.</li>
+<li>Güvenlik (port-security, DHCP koruması, vb.)</li>
+</ul>
+<p><img src="images/B06-Core_Dist_Access.png" alt="Anahtar türleri karşılaştırması"><br>
+<em>Görsel kaynağı: <a href="https://blog.router-switch.com/2014/04/network-design-with-examples-core-and-distribution/">https://blog.router-switch.com/2014/04/network-design-with-examples-core-and-distribution/</a></em></p>
+<h3 id="örnek-3">Örnek 3</h3>
+<p>20 portlu bir VLAN anahtar, 4 portlu bir ağ geçidine bağlanıyor. Aşağıdaki durumları yorumlayınız.</p>
+<ol>
+<li>Her VLAN&rsquo;daki port sayısı 5’er tanedir.</li>
+<li>Bu VLAN anahtar üzerine doğrudan bağlanacak PC sayısı 16’dır.</li>
+<li>Her VLAN&rsquo;a atanmış portlar ardışık olmak zorundadır.</li>
+</ol>
+
+
+        
+          <div class="blog-tags">
+            
+              
+              <a href="http://localhost:1313/tags/a%C4%9F/">ağ</a>&nbsp;
+            
+              
+              <a href="http://localhost:1313/tags/lan/">lan</a>&nbsp;
+            
+              
+              <a href="http://localhost:1313/tags/vlan/">vlan</a>&nbsp;
+            
+          </div>
+        
+
+        
+
+        
+      </article>
+
+      
+        <ul class="pager blog-pager">
+          
+          
+        </ul>
+      
+
+
+      
+
+    </div>
+  </div>
+</div>
+
+      <footer>
+  <div class="container">
+    
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <ul class="list-inline text-center footer-links">
+          
+          
+        </ul>
+        <p class="credits copyright text-muted">
+          
+
+          &nbsp;&bull;&nbsp;&copy;
+          
+            2026
+          
+
+          
+            &nbsp;&bull;&nbsp;
+            <a href="http://localhost:1313/">My New Hugo Site</a>
+          
+        </p>
+        
+        <p class="credits theme-by text-muted">
+          <a href="https://gohugo.io">Hugo v0.159.2</a> powered &nbsp;&bull;&nbsp; Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapted from <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          
+        </p>
+      </div>
+    </div>
+  </div>
+</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js" integrity="sha384-cMkvdD8LoxVzGF/RPUKAcvmm49FQ0oxwDF3BGKtDXcEc+T1b2N+teh/OJfpU0jr6" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous" onload="renderMathInElement(document.body);"></script>
+<script src="https://code.jquery.com/jquery-3.7.0.slim.min.js" integrity="sha384-w5y/xIeYixWvfM+A1cEbmHPURnvyqmVg5eVENruEdDjcyRLUSNej7512JQGspFUr" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+
+<script src="http://localhost:1313/js/main.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe.min.js" integrity="sha384-QELNnmcmU8IR9ZAykt67vGr9/rZJdHbiWi64V88fCPaOohUlHCqUD/unNN0BXSqy" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe-ui-default.min.js" integrity="sha384-m67o7SkQ1ALzKZIFh4CiTA8tmadaujiTa9Vu+nqPSwDOqHrDmxLezTdFln8077+q" crossorigin="anonymous"></script><script src="http://localhost:1313/js/load-photoswipe.js"></script>
+
+
+
+
+
+
+
+
+
+
+    
+  </body>
+</html>
+

@@ -1,0 +1,9 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'My New Hugo Site'
+theme = 'beautifulhugo'
+
+[markup.goldmark.renderer]
+unsafe = true
+
+ignoreLogs = ['warning-home-page-is-leaf-bundle', 'warning-goldmark-raw-html', 'warning-deprecated']

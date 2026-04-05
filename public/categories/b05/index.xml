@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>B05 on My New Hugo Site</title>
+    <link>http://localhost:1313/categories/b05/</link>
+    <description>Recent content in B05 on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 28 Mar 2025 00:00:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/b05/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>İletim Ortamları</title>
+      <link>http://localhost:1313/b05/05-iletim_ortamlari/</link>
+      <pubDate>Fri, 28 Mar 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/b05/05-iletim_ortamlari/</guid>
+      <description>&lt;h1 id=&#34;iletim-ortamları&#34;&gt;İletim Ortamları&lt;/h1&gt;&#xA;&lt;p&gt;Temelde &lt;strong&gt;atmosfer&lt;/strong&gt; ve &lt;strong&gt;kablo&lt;/strong&gt; olmak üzere iki farklı iletim ortamı&#xA;mevcuttur. Atmosferde RF (radyo frekans) dalgalarını kullanarak iletişim&#xA;gerçekleşir. Kablolarda ise genellikle &lt;strong&gt;fiberoptik&lt;/strong&gt; ve &lt;strong&gt;bakır&lt;/strong&gt; kablo&#xA;kullanılmaktadır.&lt;/p&gt;&#xA;&lt;p&gt;İnternet yaygınlaşmaya başladığında, dünyadaki her eve kablo çekmek mümkün olmadığından, mevcut altyapılardan nasıl yararlanılacağına çalışıldı. Her eve gidebilecek en kolay yöntem telefon hattı olduğundan ilk İnternet bağlantıları telefon hattı üzerinden sağlandı. Eskiden telefon hattı üzerinden internet hizmeti de kullanmaya çalışırken, şimdi internet altyapısı üzerinden -&lt;em&gt;ihtiyaç olursa&lt;/em&gt;- telefon hizmeti de kullanabiliyoruz.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

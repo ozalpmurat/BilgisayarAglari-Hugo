@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>B99s on My New Hugo Site</title>
+    <link>http://localhost:1313/b99/</link>
+    <description>Recent content in B99s on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 03 May 2024 00:00:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/b99/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Deneme Tahtası</title>
+      <link>http://localhost:1313/b99/99-deneme_tahtasi/</link>
+      <pubDate>Fri, 03 May 2024 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/b99/99-deneme_tahtasi/</guid>
+      <description>&lt;h1 id=&#34;deneme-tahtası&#34;&gt;Deneme Tahtası&lt;/h1&gt;&#xA;&lt;h2 id=&#34;material-for-mkdocs&#34;&gt;Material for MkDocs&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://squidfunk.github.io/mkdocs-material/reference/&#34;&gt;https://squidfunk.github.io/mkdocs-material/reference/&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;callouts-eklentisi&#34;&gt;Callouts eklentisi&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://squidfunk.github.io/mkdocs-material/reference/admonitions/#classic-admonitions-docsstylesheetsextracss&#34;&gt;https://squidfunk.github.io/mkdocs-material/reference/admonitions/#classic-admonitions-docsstylesheetsextracss&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;!!! warning &amp;ldquo;Writing custom titles&amp;rdquo;&#xA;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla et euismod&#xA;nulla. Curabitur feugiat, tortor non consequat finibus, justo purus auctor&#xA;massa, nec semper lorem quam in massa.&lt;/p&gt;&#xA;&lt;p&gt;!!! info &amp;ldquo;Writing custom titles&amp;rdquo;&#xA;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla et euismod&#xA;nulla. Curabitur feugiat, tortor non consequat finibus, justo purus auctor&#xA;massa, nec semper lorem quam in massa.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

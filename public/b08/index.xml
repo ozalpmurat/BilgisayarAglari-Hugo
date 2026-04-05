@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>B08s on My New Hugo Site</title>
+    <link>http://localhost:1313/b08/</link>
+    <description>Recent content in B08s on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 30 May 2025 00:00:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/b08/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>IP Yönlendirme</title>
+      <link>http://localhost:1313/b08/08-ip_yonlendirme/</link>
+      <pubDate>Fri, 30 May 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/b08/08-ip_yonlendirme/</guid>
+      <description>&lt;h1 id=&#34;ip-yönlendirme&#34;&gt;IP Yönlendirme&lt;/h1&gt;&#xA;&lt;p&gt;IP’nin yönlendirilebilir olması protokolün en güçlü özelliğidir. Çok&#xA;sayıda iletişim protokolü mevcut olmasına rağmen IP’nin&#xA;yönlendirilebilir esnek yapısı internetin temel dili olmasını&#xA;sağlamıştır. Yönlendirme işlemini &amp;ldquo;Yönlendirici(Router)&amp;rdquo; yapar.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Yönlendirme Tablosunda&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Kaynak&lt;/li&gt;&#xA;&lt;li&gt;Hedef (IP ve Maske)&lt;/li&gt;&#xA;&lt;li&gt;Ağ Geçidi&lt;/li&gt;&#xA;&lt;li&gt;Ara Birim (Interface)&lt;/li&gt;&#xA;&lt;li&gt;Ölçüt (Metrik)&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;img src=&#34;images/B08-YonlendirmeTablosu.png&#34; alt=&#34;Yönlendirme tablosu&#34;&gt;&#xA;&lt;em&gt;Linux&amp;rsquo;ta yönlendirme tablosu. Hem kablolu hem de kablosuz bağlantı aktif&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;images/B08-CiscoYonlendirme.png&#34; alt=&#34;Cisco&amp;rsquo;da yönledirme tablosu&#34;&gt;&lt;br&gt;&#xA;&lt;em&gt;Görsel kaynağı: &lt;a href=&#34;https://willgrana.com/posts/reading-cisco-ios-routing-table/&#34;&gt;https://willgrana.com/posts/reading-cisco-ios-routing-table/&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Yönlendirme tablosunda birbirini kapsayan kurallar var ise bunlar&#xA;küçükten büyüğe sıra ie değerlendirilir.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

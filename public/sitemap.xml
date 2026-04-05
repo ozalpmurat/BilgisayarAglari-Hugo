@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://example.org/b01/</loc>
+  </url><url>
+    <loc>https://example.org/b02/</loc>
+  </url><url>
+    <loc>https://example.org/b03/</loc>
+  </url><url>
+    <loc>https://example.org/b04/</loc>
+  </url><url>
+    <loc>https://example.org/b05/</loc>
+  </url><url>
+    <loc>https://example.org/b06/</loc>
+  </url><url>
+    <loc>https://example.org/b07/</loc>
+  </url><url>
+    <loc>https://example.org/b08/</loc>
+  </url><url>
+    <loc>https://example.org/b09/</loc>
+  </url><url>
+    <loc>https://example.org/b10/</loc>
+  </url><url>
+    <loc>https://example.org/b11/</loc>
+  </url><url>
+    <loc>https://example.org/b99/</loc>
+  </url><url>
+    <loc>https://example.org/categories/</loc>
+  </url><url>
+    <loc>https://example.org/</loc>
+  </url><url>
+    <loc>https://example.org/tags/</loc>
+  </url>
+</urlset>

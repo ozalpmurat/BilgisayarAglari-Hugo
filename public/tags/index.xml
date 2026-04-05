@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on My New Hugo Site</title>
+    <link>http://localhost:1313/tags/</link>
+    <description>Recent content in Tags on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 20 Jun 2025 00:00:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ağ</title>
+      <link>http://localhost:1313/tags/a%C4%9F/</link>
+      <pubDate>Fri, 20 Jun 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/a%C4%9F/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Alt-Ağ</title>
+      <link>http://localhost:1313/tags/alt-a%C4%9F/</link>
+      <pubDate>Fri, 20 Jun 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/alt-a%C4%9F/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ip</title>
+      <link>http://localhost:1313/tags/ip/</link>
+      <pubDate>Fri, 20 Jun 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/ip/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Izleme</title>
+      <link>http://localhost:1313/tags/izleme/</link>
+      <pubDate>Fri, 30 May 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/izleme/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Yönetim</title>
+      <link>http://localhost:1313/tags/y%C3%B6netim/</link>
+      <pubDate>Fri, 30 May 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/y%C3%B6netim/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Yönlendirme</title>
+      <link>http://localhost:1313/tags/y%C3%B6nlendirme/</link>
+      <pubDate>Fri, 30 May 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/y%C3%B6nlendirme/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Güvenlik</title>
+      <link>http://localhost:1313/tags/g%C3%BCvenlik/</link>
+      <pubDate>Tue, 22 Apr 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/g%C3%BCvenlik/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Iletim-Ortamı</title>
+      <link>http://localhost:1313/tags/iletim-ortam%C4%B1/</link>
+      <pubDate>Fri, 28 Mar 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/iletim-ortam%C4%B1/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lan</title>
+      <link>http://localhost:1313/tags/lan/</link>
+      <pubDate>Mon, 17 Mar 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/lan/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Vlan</title>
+      <link>http://localhost:1313/tags/vlan/</link>
+      <pubDate>Mon, 17 Mar 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/vlan/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Katman</title>
+      <link>http://localhost:1313/tags/katman/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/katman/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Osi</title>
+      <link>http://localhost:1313/tags/osi/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/osi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Temel-Kavramlar</title>
+      <link>http://localhost:1313/tags/temel-kavramlar/</link>
+      <pubDate>Fri, 07 Mar 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/temel-kavramlar/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Topoloji</title>
+      <link>http://localhost:1313/tags/topoloji/</link>
+      <pubDate>Thu, 06 Jun 2024 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/topoloji/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Benzetim</title>
+      <link>http://localhost:1313/tags/benzetim/</link>
+      <pubDate>Fri, 03 May 2024 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/benzetim/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deneme</title>
+      <link>http://localhost:1313/tags/deneme/</link>
+      <pubDate>Fri, 03 May 2024 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/deneme/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Modelleme</title>
+      <link>http://localhost:1313/tags/modelleme/</link>
+      <pubDate>Fri, 03 May 2024 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/tags/modelleme/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

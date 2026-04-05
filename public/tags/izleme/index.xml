@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Izleme on My New Hugo Site</title>
+    <link>http://localhost:1313/tags/izleme/</link>
+    <description>Recent content in Izleme on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 30 May 2025 00:00:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/izleme/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ağ İzleme ve Yönetimi</title>
+      <link>http://localhost:1313/b11/11-ag_izleme_ve_yonetim/</link>
+      <pubDate>Fri, 30 May 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/b11/11-ag_izleme_ve_yonetim/</guid>
+      <description>&lt;h1 id=&#34;ağ-izleme-ve-yönetimi&#34;&gt;Ağ İzleme ve Yönetimi&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ağ izleme kavramı&lt;/li&gt;&#xA;&lt;li&gt;Proaktif vs reaktif izleme&lt;/li&gt;&#xA;&lt;li&gt;Performans, güvenlik ve arıza tespiti neden önemlidir?&lt;/li&gt;&#xA;&lt;li&gt;ISO/OSI ve TCP/IP katmanlarına göre izleme&lt;/li&gt;&#xA;&lt;li&gt;FCAPS modeli (Fault, Configuration, Accounting, Performance, Security)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;temel-protokoller&#34;&gt;Temel Protokoller&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;SNMP (Simple Network Management Protocol)&lt;/li&gt;&#xA;&lt;li&gt;Syslog protokolü&lt;/li&gt;&#xA;&lt;li&gt;NetFlow, sFlow, IPFIX&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;ağ-izleme-araçları&#34;&gt;Ağ İzleme Araçları&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Open-source ve ticari araçlara genel bakış&lt;/li&gt;&#xA;&lt;li&gt;Wireshark, tcpdump, nmap&lt;/li&gt;&#xA;&lt;li&gt;Zabbix, Nagios, MRTG, PRTG, LibreNMS, NetDisco, Cacti&lt;/li&gt;&#xA;&lt;li&gt;Rsyslog, Graylog, vb.&lt;/li&gt;&#xA;&lt;li&gt;Wazuh&lt;/li&gt;&#xA;&lt;li&gt;Ntopng / Grafana / Prometheus&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;log-işlemleri&#34;&gt;Log işlemleri&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Rsyslog&lt;/li&gt;&#xA;&lt;li&gt;SIEM, Graylog&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;performans-izleme&#34;&gt;Performans İzleme&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;CPU, RAM, disk, ping, latency ölçümleri&lt;/li&gt;&#xA;&lt;li&gt;MRTG, PRTG, Cacti, SmokePing, vb.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;ağ-haritalama-ve-topoloji-görselleştirme&#34;&gt;Ağ Haritalama ve Topoloji Görselleştirme&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Network topology tools: Netdisco, OpenNMS, The Dude&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;güvenlik-olaylarının-izlenmesi&#34;&gt;Güvenlik Olaylarının İzlenmesi&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;IDS/IPS sistemleri (Snort, Suricata)&lt;/li&gt;&#xA;&lt;li&gt;Port taramaları ve anormallik tespiti&lt;/li&gt;&#xA;&lt;li&gt;SIEM sistemlerine giriş&lt;/li&gt;&#xA;&lt;li&gt;CrowdSec&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;otomasyon-ve-betikleme&#34;&gt;Otomasyon ve Betikleme&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ağ izleme işlemleri için basit betikler (Bash, Python, Expect)&lt;/li&gt;&#xA;&lt;li&gt;API ile izleme sistemlerine entegrasyon (anahtarlar da API destekliyor artık). HP Aruba CX OS işletim sistemi VM.&lt;/li&gt;&#xA;&lt;li&gt;Webhook, alert script örnekleri&lt;/li&gt;&#xA;&lt;li&gt;DevOps araçları (Ansible gibi)&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

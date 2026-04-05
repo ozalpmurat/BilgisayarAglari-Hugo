@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Katman on My New Hugo Site</title>
+    <link>http://localhost:1313/tags/katman/</link>
+    <description>Recent content in Katman on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 13 Mar 2025 00:00:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/katman/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OSI Modeli</title>
+      <link>http://localhost:1313/b03/03-osi/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/b03/03-osi/</guid>
+      <description>&lt;h1 id=&#34;osi-modeli&#34;&gt;OSI Modeli&lt;/h1&gt;&#xA;&lt;p&gt;Bilgisayar ağlarının nasıl çalıştığını anlamak için kullanılır. Geliştirilen donanımlar ve yazılımların, standartlara uymasını ve dolayısıyla İnternet üzerinde sorunsuzca iletişim kurabilmesini sağlar.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;images/B03-OSI_ChatGPT.jpg&#34; alt=&#34;ChatGPT&amp;rsquo;den &amp;ldquo;Zihni Sinir projesi&amp;rdquo; tarzında OSI modeli katmanları&#34;&gt;&#xA;&lt;em&gt;ChatGPT&amp;rsquo;den &amp;ldquo;Zihni Sinir projesi&amp;rdquo; tarzında OSI modeli katmanları&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;internetin-kısa-tarihçesi&#34;&gt;İnternet&amp;rsquo;in Kısa Tarihçesi&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;images/B03-ARPAnet-1970.png&#34; alt=&#34;ARPANET 1970&#34;&gt;&#xA;&lt;em&gt;ARPANET 1970&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;ARPANET, Advanced Research Projects Agency Network (Gelişmiş Araştırma Projeleri Ajansı Ağı) ifadesinin kısaltmasıdır.&#xA;1960&amp;rsquo;ların sonunda ABD Savunma Bakanlığına bağlı DARPA tarafından finanse edilen bir araştırma ağıdır.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

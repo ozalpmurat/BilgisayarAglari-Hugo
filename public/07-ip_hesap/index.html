@@ -1,0 +1,886 @@
+
+
+<!DOCTYPE html>
+<html lang="en" itemscope itemtype="http://schema.org/WebPage">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+ 
+
+
+      <title>İnternet Protokolü - IP - </title>
+
+  <meta name="description" content="İnternet&rsquo;in Protokolü: IP
+Bu bölümdeki içeriği anlattığım bir video var. Alt ağlara bölme konusuna kadar anlatmıştım. İsteyenler videodan da faydalanabilir: https://www.youtube.com/embed/e9-lU0aXz1g
+
+Genel Bilgiler
+{width=&ldquo;300&rdquo;}
+IPv4 adresleri tükendiği için, artık IPv6 adresleri dağıtılmaktadır. Uzunca bir süre daha ikisini birlikte kullanmak zorundayız.
+IPv4 adresleme sisteminde $2^{32}$ IP adresi kullanılabilirken, IPv6 adreslemesinde $2^{128}$ adet IP adresi kullanılabilmektedir. Aşağıda bu iki sayı açık olarak yazılmıştır:
+
+IPv4 adres sayısı: $4.294.967.296$ (yaklaşık 4,3 milyar)
+IPv6 adres sayısı: $340.282.366.920.938.463.463.374.607.431.768.211.456$
+
+Bu ders içerisinde IP ifadesi her kullanıldığında, IPv4 anlaşılmalıdır. Bu ders açısından ikisi arasındaki en önemli fark; birisinin 32, diğerinin ise 128 bit olmasıdır. IP hesaplamaları tamamen aynıdır. Hesap mantığını anlamak için v4 hesapları -kısa olduğu için- daha iyi olacaktır. Sonrasında aynı hesapları v6&rsquo;da da yapabilirsiniz."><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "My New Hugo Site",
+  "url": "http://localhost:1313/",
+  "@id": "http://localhost:1313/#website"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name":  null ,
+  "@id": "http://localhost:1313/#organization",
+  "url": "http://localhost:1313/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "İnternet Protokolü - IP",
+  "@id": "http://localhost:1313/07-ip_hesap/",
+  "url": "http://localhost:1313/07-ip_hesap/",
+  "breadcrumb": {
+    "@id": "http://localhost:1313/07-ip_hesap/#breadcrumb"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@id": "http://localhost:1313/07-ip_hesap/#breadcrumb",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "item": "http://localhost:1313/",
+      "name": "Home",
+      "position": 1
+    },
+    {
+      "@type": "ListItem",
+      "item": "http://localhost:1313/07-ip_hesap/",
+      "name": "İnternet Protokolü - IP",
+      "position": 2
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "http://localhost:1313/07-ip_hesap/#article",
+  "isPartOf": {
+    "@id": "http://localhost:1313/07-ip_hesap/"
+  },
+  "author": {
+    "name": "",
+    "url": "http://localhost:1313/",
+    "@id": "http://localhost:1313/#author"
+  },
+  "headline": "İnternet Protokolü - IP",
+  "description": "İnternet\u0026rsquo;in Protokolü: IP Bu bölümdeki içeriği anlattığım bir video var. Alt ağlara bölme konusuna kadar anlatmıştım. İsteyenler videodan da faydalanabilir: https:\/\/www.youtube.com\/embed\/e9-lU0aXz1g Genel Bilgiler {width=\u0026ldquo;300\u0026rdquo;}\nIPv4 adresleri tükendiği için, artık IPv6 adresleri dağıtılmaktadır. Uzunca bir süre daha ikisini birlikte kullanmak zorundayız.\nIPv4 adresleme sisteminde $2^{32}$ IP adresi kullanılabilirken, IPv6 adreslemesinde $2^{128}$ adet IP adresi kullanılabilmektedir. Aşağıda bu iki sayı açık olarak yazılmıştır:\nIPv4 adres sayısı: $4.294.967.296$ (yaklaşık 4,3 milyar) IPv6 adres sayısı: $340.282.366.920.938.463.463.374.607.431.768.211.456$ Bu ders içerisinde IP ifadesi her kullanıldığında, IPv4 anlaşılmalıdır. Bu ders açısından ikisi arasındaki en önemli fark; birisinin 32, diğerinin ise 128 bit olmasıdır. IP hesaplamaları tamamen aynıdır. Hesap mantığını anlamak için v4 hesapları -kısa olduğu için- daha iyi olacaktır. Sonrasında aynı hesapları v6\u0026rsquo;da da yapabilirsiniz.\n",
+  "inLanguage": "en",
+  "wordCount":  3607 ,
+  "timeRequired": "PT17M",
+  "dateCreated": "2025-06-20T00:00:00+03:00",
+  "datePublished": "2025-06-20T00:00:00+03:00",
+  "dateModified": "2025-06-20T00:00:00+03:00",
+  "keywords": [ "ağ, ip, alt-ağ" ],
+  "mainEntityOfPage": {
+    "@id": "http://localhost:1313/07-ip_hesap/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "http://localhost:1313/",
+    "logo": {
+        "@type": "ImageObject",
+        "url": "http://localhost:1313/",
+        "height": 60 ,
+        "width": 60
+    }
+  }
+}
+</script>
+
+
+
+<meta property="og:title" content="İnternet Protokolü - IP" />
+<meta property="og:description" content="İnternet&rsquo;in Protokolü: IP
+Bu bölümdeki içeriği anlattığım bir video var. Alt ağlara bölme konusuna kadar anlatmıştım. İsteyenler videodan da faydalanabilir: https://www.youtube.com/embed/e9-lU0aXz1g
+
+Genel Bilgiler
+{width=&ldquo;300&rdquo;}
+IPv4 adresleri tükendiği için, artık IPv6 adresleri dağıtılmaktadır. Uzunca bir süre daha ikisini birlikte kullanmak zorundayız.
+IPv4 adresleme sisteminde $2^{32}$ IP adresi kullanılabilirken, IPv6 adreslemesinde $2^{128}$ adet IP adresi kullanılabilmektedir. Aşağıda bu iki sayı açık olarak yazılmıştır:
+
+IPv4 adres sayısı: $4.294.967.296$ (yaklaşık 4,3 milyar)
+IPv6 adres sayısı: $340.282.366.920.938.463.463.374.607.431.768.211.456$
+
+Bu ders içerisinde IP ifadesi her kullanıldığında, IPv4 anlaşılmalıdır. Bu ders açısından ikisi arasındaki en önemli fark; birisinin 32, diğerinin ise 128 bit olmasıdır. IP hesaplamaları tamamen aynıdır. Hesap mantığını anlamak için v4 hesapları -kısa olduğu için- daha iyi olacaktır. Sonrasında aynı hesapları v6&rsquo;da da yapabilirsiniz." />
+<meta property="og:url" content="http://localhost:1313/07-ip_hesap/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="My New Hugo Site" />
+
+  <meta name="twitter:title" content="İnternet Protokolü - IP" />
+  <meta name="twitter:description" content="İnternet&rsquo;in Protokolü: IP
+Bu bölümdeki içeriği anlattığım bir video var. Alt ağlara bölme konusuna kadar anlatmıştım. İsteyenler videodan da faydalanabilir: …">
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="generator" content="Hugo 0.159.2">
+  <link rel="alternate" href="http://localhost:1313/index.xml" type="application/rss+xml" title="My New Hugo Site"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" integrity="sha384-5TcZemv2l/9On385z///+d7MSYlvIEw9FuZTIdZ14vJLqWphw7e7ZPuOiCHJcFCP" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/brands.css" integrity="sha384-+eXGm6TmVoCZR1gX03US+L++L2mJIfOvp2X0+luTuEktXaF5F+e3zn0sO0HBvOyT" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/fontawesome.css" integrity="sha384-B5nyPZa7e84uCJEYHtevCdVYtQosWsbDSRtq3cy/jeSVtQW05GL8CKXO7waXsjPK" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/regular.css" integrity="sha384-V71z/A/p/DGaZAryHhiSXRQj8HdQmK2nBgL2bX23MGD+h6ZKpyxOO76f5eSXmIaj" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/solid.css" integrity="sha384-1IIShlrK5iYgvS7OAgIH3prz4RAFP7hHZ2MaLIb9l3+trFwwnw/NdCWcUHlymZDU" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/svg.css" integrity="sha384-iBa7uugTOHXqQ2ngvDYJyKrPPQbd9n2P3EQe+o/0+HZe5TNvV+LO5X0lLLUrXLHP" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/svg-with-js.css" integrity="sha384-STWnS5AGz6M2YxsnGAd536EqcE2y+ktGovMMuhtXLsCBtl7lujeQj2eN4eDxa57x" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/v4-font-face.css" integrity="sha384-fH83IkgQi7kturzlxpXfNdsR8aUOcqj5HUORRVnSvJgObZkIw6aqKAaQx20IWyB/" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/v4-shims.css" integrity="sha384-cCODJHSivNBsaHei/8LC0HUD58kToSbDU+xT7Rs51BO1v/IvgT/uM0W6xMoUqKfn" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/v5-font-face.css" integrity="sha384-atSdF89mIn15dv+o2LKkDM6mCh3hwh6A7mwZ6F2it/kenqZbMu+QW/ye1OG4XSWV" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous"><link rel="stylesheet" href="http://localhost:1313/css/main.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" /><link rel="stylesheet" href="http://localhost:1313/css/syntax.css" /><link rel="stylesheet" href="http://localhost:1313/css/codeblock.css" /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe.min.css" integrity="sha384-h/L2W9KefUClHWaty3SLE5F/qvc4djlyR4qY3NUV5HGQBBW7stbcfff1+I/vmsHh" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/default-skin/default-skin.min.css" integrity="sha384-iD0dNku6PYSIQLyfTOpB06F2KCZJAKLOThS5HRe8b3ibhdEQ6eKsFf/EeFxdOt5R" crossorigin="anonymous">
+
+  </head>
+  <body>
+    <nav class="navbar navbar-default navbar-fixed-top navbar-custom">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#main-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="http://localhost:1313/">My New Hugo Site</a>
+    </div>
+
+    <div class="collapse navbar-collapse" id="main-navbar">
+      <ul class="nav navbar-nav navbar-right">
+        
+
+        
+
+        
+      </ul>
+    </div>
+
+    
+
+  </div>
+</nav>
+
+
+
+
+    
+
+
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+<div class="pswp__bg"></div>
+
+<div class="pswp__scroll-wrap">
+    
+    <div class="pswp__container">
+      <div class="pswp__item"></div>
+      <div class="pswp__item"></div>
+      <div class="pswp__item"></div>
+    </div>
+    
+    <div class="pswp__ui pswp__ui--hidden">
+    <div class="pswp__top-bar">
+      
+      <div class="pswp__counter"></div>
+      <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+      <button class="pswp__button pswp__button--share" title="Share"></button>
+      <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+      <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+      
+      
+      <div class="pswp__preloader">
+        <div class="pswp__preloader__icn">
+          <div class="pswp__preloader__cut">
+            <div class="pswp__preloader__donut"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+      <div class="pswp__share-tooltip"></div>
+    </div>
+    <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+    </button>
+    <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+    </button>
+    <div class="pswp__caption">
+      <div class="pswp__caption__center"></div>
+    </div>
+    </div>
+    </div>
+</div>
+
+
+  
+  
+  
+
+
+
+
+
+
+  
+
+  <header class="header-section ">
+    
+    
+    <div class="intro-header no-img">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+            <div class="page-heading">
+              
+                <h1>İnternet Protokolü - IP</h1>
+              
+              
+                <hr class="small">
+              
+              
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+  </header>
+
+
+    
+<div class="container" role="main">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+      <article role="main" class="blog-post">
+        <h1 id="internetin-protokolü-ip">İnternet&rsquo;in Protokolü: IP</h1>
+<p>Bu bölümdeki içeriği anlattığım bir video var. Alt ağlara bölme konusuna kadar anlatmıştım. İsteyenler videodan da faydalanabilir: <a href="https://www.youtube.com/embed/e9-lU0aXz1g">https://www.youtube.com/embed/e9-lU0aXz1g</a>
+<img src="https://www.youtube.com/embed/e9-lU0aXz1g" alt="type:video"></p>
+<h2 id="genel-bilgiler">Genel Bilgiler</h2>
+<p><img src="images/B07-IP_Version.png" alt="a">{width=&ldquo;300&rdquo;}</p>
+<p>IPv4 adresleri tükendiği için, artık IPv6 adresleri dağıtılmaktadır. Uzunca bir süre daha ikisini birlikte kullanmak zorundayız.</p>
+<p>IPv4 adresleme sisteminde $2^{32}$ IP adresi kullanılabilirken, IPv6 adreslemesinde $2^{128}$ adet IP adresi kullanılabilmektedir. Aşağıda bu iki sayı açık olarak yazılmıştır:</p>
+<ul>
+<li><strong>IPv4 adres sayısı</strong>: $4.294.967.296$ (yaklaşık 4,3 milyar)</li>
+<li><strong>IPv6 adres sayısı</strong>: $340.282.366.920.938.463.463.374.607.431.768.211.456$</li>
+</ul>
+<p><strong>Bu ders içerisinde IP ifadesi her kullanıldığında, IPv4 anlaşılmalıdır.</strong> Bu ders açısından ikisi arasındaki en önemli fark; birisinin 32, diğerinin ise 128 bit olmasıdır. IP hesaplamaları tamamen aynıdır. Hesap mantığını anlamak için v4 hesapları -<em>kısa olduğu için</em>- daha iyi olacaktır. Sonrasında aynı hesapları v6&rsquo;da da yapabilirsiniz.</p>
+<h3 id="iana-ip-dağıtan-kuruluş">IANA: IP Dağıtan Kuruluş</h3>
+<p><a href="https://www.iana.org/">https://www.iana.org/</a> web sitesinde faaliyetleri hakkında bilgi alınabilir.</p>
+<p><img src="images/B07-IANA1.png" alt="IANA"><br>
+<em>IANA tarafından yetkilendirilen bölgesel internet kayıtçıları (RIR)</em></p>
+<p>IANA, IP adreslerini /8 şeklinde RIR&rsquo;lara dağıttı.
+<img src="images/B07-IANA2.png" alt="/8 IP adresleri"><br>
+<em>Görsel kaynağı: <a href="https://www.iana.org/assignments/ipv4-address-space/ipv4-address-space.xhtml">https://www.iana.org/assignments/ipv4-address-space/ipv4-address-space.xhtml</a></em></p>
+<p>IANA elindeki tüm IPv4 adresleri 2011&rsquo;de bitti.
+<img src="images/B07-IPv4-bitmesi.png" alt="IPv4 bitmesi"><br>
+<em>Görsel kaynağı: <a href="https://en.wikipedia.org/wiki/IPv4_address_exhaustion">https://en.wikipedia.org/wiki/IPv4_address_exhaustion</a></em></p>
+<h3 id="ip-sınıfları">IP Sınıfları</h3>
+<p>IP&rsquo;nin ilk tasarlandığı sıralarda ortaya çıkmış bir kavramdır.
+Kurumlarda IP adresleri tahsis edilirken ihtiyaca göre optimal sayıda
+IP  adresi verebilmek için tasarlanmıştır. En büyük IP sınıfı A sınıfı olanlar, en küçük IP sınıfı da C sınıfı olanlardır.</p>
+<p>!!! info &ldquo;Güncel bilgi&rdquo;
+Günümüzde IP sınıfları bu anlamın yanında, ağın büyüklüğünü ifade etmek için kullanılmaktadır.</p>
+<p><img src="images/B07-IP_Sinif1.png" alt="IP Sınıfları"><br>
+<em>Görsel kaynağı: <a href="https://medium.com/networks-security/tricks-to-remember-five-classes-of-ipv4-484c191678fb">https://medium.com/networks-security/tricks-to-remember-five-classes-of-ipv4-484c191678fb</a></em></p>
+<p><img src="images/B07-IP_Sinif2.png" alt="IP sınıfları">{width=&ldquo;700&rdquo;}<br>
+<em>Görsel kaynağı: <a href="https://www.routerfreak.com/definitive-guide-ip-address-classes/">https://www.routerfreak.com/definitive-guide-ip-address-classes/</a></em></p>
+<p><strong>Örnekler:</strong></p>
+<ul>
+<li><strong>BŞEÜ</strong>: <code>79.123.224.15</code> A sınıfı olduğu için, bu IP&rsquo;nin dahil olduğu ağda $2^{24}$ (~16M) tane IP olabilir.</li>
+<li><strong>ODTÜ</strong>: <code>144.122.145.153</code> IP adresi B sınıfıdır. Bu IP&rsquo;nin dahil olduğu ağda, $2^{16}$ (~65K) tane IP olabilir.</li>
+<li><strong>SAÜ</strong>: <code>193.140.253.240</code> IP adresi C sınıfıdır. Bu IP&rsquo;nin dahil olduğu ağda $2^8$ (256) tane IP olabilir.</li>
+</ul>
+<p>!!! warn &ldquo;IP sınıflarının günümüzdeki anlamı&rdquo;
+İlk başta IP adresleri dağıtılırken kolaylık olsun diye tasarlanmış olan IP sınıfları günümüzde bu anlamda kullanılmamaktadır. BŞEÜ&rsquo;de 16M IP adresi yoktur. SAÜ&rsquo;de de C sınıfından (256) daha fazla IP adresi vardır. Örneklerden sadece ODTÜ&rsquo;nünki gerçekten B sınıfı olarak (~65K) tahsis edilmiştir.</p>
+<h2 id="rezerve-ip-adresleri">Rezerve IP Adresleri</h2>
+<p>IETF ve IANA tarafından, özel amaçlar için kullanılmak üzere farklı adres blokları ayrılmıştır. En temel olarak; ==özel== ve ==genel== IP adresleri şeklinde bir ayrım yapılmıştır. İç ağda özel IP adresine sahip olan bilgisayarlar, İnternet&rsquo;e çıkarken genel IP adresi kullanırlar.</p>
+<p>Bunların dışında da farklı amaçlarla ayrılmış adres aralıkları bulunmaktadır. Aşağıda ayrılmış olan bu adresler kısaca açıklanmıştır.</p>
+<h3 id="özel-ve-genel-ip-adresleri-private--public-ip-blocks">Özel ve genel IP Adresleri (Private &amp; public IP Blocks)</h3>
+<p>Özel (private) IP adresleri, İnternet&rsquo;te kullanılmayan IP adresleridir. Bu nedenle <em>sanal IP adresi</em> de denir. İnternet üzerinde hiçbir yönlendirici tarafından iletilmezler. Bu adreslerin kullanım amacı, test uygulamaları ve NAT uygulamaları gibi durumlardır. Aşağıdaki tabloda özel IP adres aralıkları verilmiştir. Bunların dışındaki adresler, genel (public) IP adresidir.</p>
+<table>
+  <thead>
+      <tr>
+          <th>CIDR gösterimi</th>
+          <th>Adres aralığı</th>
+          <th>IP sayısı</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>/8</td>
+          <td>10.0.0.0 - 10.255.255.255</td>
+          <td>16.777.216</td>
+      </tr>
+      <tr>
+          <td>/12</td>
+          <td>172.16.0.0 - 172.31.255.255</td>
+          <td>1.048.576</td>
+      </tr>
+      <tr>
+          <td>/16</td>
+          <td>192.168.0.0 - 192.168.255.255</td>
+          <td>65.536</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="diğer-ayrılmış-ip-adres-aralıkları">Diğer ayrılmış IP adres aralıkları</h3>
+<table>
+  <thead>
+      <tr>
+          <th><strong>Adres bloğu</strong></th>
+          <th><strong>Adres aralığı</strong></th>
+          <th><strong>Adres sayısı</strong></th>
+          <th><strong>Açıklama</strong></th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>0.0.0.0/8</td>
+          <td>0.0.0.0 - 0.255.255.255</td>
+          <td>16.777.216</td>
+          <td>Ağın kendisi (“Bu” ağ)</td>
+      </tr>
+      <tr>
+          <td>127.0.0.0/8</td>
+          <td>127.0.0.0 - 127.255.255.255</td>
+          <td>16.777.216</td>
+          <td>Loopback (localhost)</td>
+      </tr>
+      <tr>
+          <td>169.254.0.0/16</td>
+          <td>169.254.0.0 - 169.254.255.255</td>
+          <td>65.536</td>
+          <td>Link-local</td>
+      </tr>
+  </tbody>
+</table>
+<p><strong>Loopback adresi</strong>: Bilgisayarın kendisini temsil eder. Paketler bilgisayardan cihazdan asla ayrılmazlar. Bilgisayarın kendi üzerinde çalıştırılan uygulamalar için kullanılır. Test amacıyla da kullanılabilir.</p>
+<p>IPv4 için, <code>127.0.0.0/8</code> A sınıfı adres bloğunun tamamı loopback için ayrılmıştır. IPv6&rsquo;da ise bu amaçla sadece <code>::1</code> adresi kullanılır.</p>
+<p><strong>Link-local adresler</strong>: DHCP vasıtasıyla otomatik IP almak üzere yapılandırılmış ağlarda, bir IP adresi alamayan bilgisayarlar bu bloktan kendi kendine bir IP adresi verirler. Eğer bir bilgisayarda <code>169.254.X.X</code> şeklinde bir IP adresi görürseniz, &ldquo;<em>bu bilgisayar IP alamamış</em>&rdquo; denir. Eğer DHCP sisteminde bir sorun olursa, link-local adresler sayesinde aynı ağdaki (LAN) bilgisayarlar kendileri arasında haberleşebilirler.</p>
+<h3 id="nat-network-address-translation">NAT (Network Address Translation)</h3>
+<p><img src="images/B07-NAT_Tablosu.png" alt="NAT"><br>
+<em>Görsel kaynağı: <a href="https://onlinecomputertips.com/support-categories/networking/601-network-address-translation-nat/">https://onlinecomputertips.com/support-categories/networking/601-network-address-translation-nat/</a></em></p>
+<p>Bir IP adresinin, diğer ağlara giderken farklı bir adrese dönüştürülmesi işlemidir. Genellikle, kurumlarda tahsis edilen az sayıda <em>-hatta tek-</em> public IP adresini, çok sayıda bilgisayarda kullanabilmek için uygulanır. IPv4&rsquo;ün beklenenden erken bitmesine karşılık çözüm olarak kullanılmaktadır. IPv6&rsquo;ya geçildiğinde bu işlemlere gerek kalmayacaktır.</p>
+<p><strong>NAT Tablosu</strong>: NAT işlemi yapılırken hangi IP adresini kimin ne zaman kullandığını tutar. Bu sayede ilgili IP&rsquo;nin yaptığı isteklere gelen cevaplar doğru şekilde iletilebilir.</p>
+<p>!!! note &ldquo;Bahçe terliği benzetmesi&rdquo;
+Yalnızca 1 public IP adresi olan bir kurumun ağında çok sayıda bilgisayar internet&rsquo;e çıkıyor olsun. Bu örneği, evin arka bahçe kapısında tek terlik bulunmasına benzetebiliriz. Bahçede işi olan kişi terliği giyer, işini halledince terliği çıkarıp eve girer. Sonra başkası aynı terliği kullanır. Bahçeyi gören komşular hep aynı terlikleri görürler ama o terlikleri kullanan kişi değişmiş olur.</p>
+<h2 id="ip-adresi-ve-hesaplamaları">IP Adresi ve Hesaplamaları</h2>
+<p>32 bit uzunluğa sahip olan IP adresi 2 temel bileşene sahiptir:</p>
+<ol>
+<li>Ağ tanımlayıcı</li>
+<li>Host tanımlayıcı</li>
+</ol>
+<p><img src="images/B07-IP2.png" alt="IP bileşenleri"><br>
+<em>IP bileşenleri</em></p>
+<p>!!! note &ldquo;Host&rdquo;
+Bir ağ içerisinde IP atanabilen ve kendisinin ağa bağlanma ihtiyacı olan cihazların tümüne <strong>host</strong> denir. Örneğin; bilgisayar, yönlendirici, güvenlik duvarı, akıllı saat, cep telefonu, IoT cihazları, vb.</p>
+<p>IP adresleri 32 bitin sekizerli olarak gruplandırılması ve onluk (decimal) olarak gösterilmesi şeklindedir. Bu 8 bitlik grupların her birine <strong>oktet</strong> denir. Her oktet birbirinden nokta ile ayrılır.</p>
+<p><img src="images/B07-IP1.png" alt="IP adresi">{width=&ldquo;500&rdquo;}<br>
+<em>Görsel kaynağı: <a href="https://www.cloudns.net/blog/what-is-ipv4-everything-you-need-to-know/">https://www.cloudns.net/blog/what-is-ipv4-everything-you-need-to-know/</a></em></p>
+<p>!!! note &ldquo;Kaç bitle kaç adres?&rdquo;
+$N$ tane bit kullanılarak yapılacak bir adresleme sisteminde, $2^N$ tane adres kullanılabilir.</p>
+<p><img src="images/B07-4bit_ile_16_adres.png" alt="a"><br>
+<em>4 bit ile 2^4=16 tane farklı adres kullanılabilir</em></p>
+<h3 id="host-ve-network-kısımlarının-ayrıştırılması">Host ve Network Kısımlarının Ayrıştırılması</h3>
+<p>Bir IP adresinde soldan itibaren ilk X tane bit ağ tanımlayıcısıdır. Geri kalan Y tane bit te host tanımlayıcısıdır. Bu durumda $X+Y=32$ olur.</p>
+<p><img src="images/B07_IP_Adresi_Host_ve_Net_ID.png" alt="a"><br>
+<em>Görsel kaynağı: <a href="https://sherihansliit.blogspot.com/2012/12/understanding-ip-address-configuration.html/">https://sherihansliit.blogspot.com/2012/12/understanding-ip-address-configuration.html/</a></em></p>
+<p>!!! question &ldquo;Müteahhit problemi&rdquo;
+Metin adında bir müteahhit, bir arazi üzerinde konut projesi yapacak. Metin&rsquo;e şu şartlarla izin veriliyor:</p>
+<pre><code>1. Toplam 16 tane adres numarası kullanabilir. Bu numaraları bina numarası veya daire numarası olarak kullanabilir.
+2. Her binada zemin kat ve çatı katında kimse oturamaz.
+
+Metin, kaç daireli kaç bina yapmalı ki; hem kârı çok azalmasın hem de müşteriler mutsuz olmasın?
+![a](images/B07-Müteahhit.png)
+*Müteahhit problemi. 16 daireli tek bina mı, 8 daireli 2 bina mı, ya da?*
+</code></pre>
+<p>!!! note
+Ağlardaki bilgisayar sayıları (kullanılabilecek IP sayıları) belirlenirken maksimum kapasite 2&rsquo;nin kuvveti $(2^n)$ alınarak belirlenir.</p>
+<p><strong>ÖRNEK :</strong> Bir şirketin iki farklı şubesinde 120 ve 280 adet bilgisayar
+kullanılmaktadır. Bu şirketler için optimal ağ büyüklüklerini hesaplayınız.</p>
+<p><img src="images/B07-2nin_Kuvvetleri.png" alt="a"></p>
+<p>!!! note &ldquo;IP sayısı ve host sayısı&rdquo;
+Host tanımlayıcısı kısmındaki bit sayısı ile elde edilebilecek adres sayısı, o ağda kullanılabilecek IP adresi sayısıdır. Her ağın ilk IP adresi <code>ağ adresi</code> ve son IP adresi de <code>yayın adresi</code> olarak kullanıldığından, her ağda kullanılabilecek <strong>host sayısı IP sayısından 2 eksiktir</strong>.</p>
+<ul>
+<li>Host bitleri : $N$ tane</li>
+<li>Ağdaki IP adresi : $2^N$ tane</li>
+<li>Ağda kullanılabilecek host sayısı $2^N-2$</li>
+</ul>
+<p><strong>ÖRNEK :</strong> 10.9.8.0 IP adresinin 30. bitten sonra bölündüğünü varsayalım. Bu ağda kullanılabilecek bütün IP adreslerini, kullanım amacına göre yazalım.</p>
+<p><img src="images/B07-Ornek-30bit.png" alt="a"></p>
+<p>IP sayısı = $2^2=4$ tane<br>
+Host sayısı = $2^2-2=2$ tane</p>
+<ol>
+<li>IP adresi 10.9.8.0 : <code>Ağ adresi</code></li>
+<li>IP adresi 10.9.8.1 : <code>Hostlar için kullanılabilir</code></li>
+<li>IP adresi 10.9.8.2 : <code>Hostlar için kullanılabilir</code></li>
+<li>IP adresi 10.9.8.3 : <code>Yayın adresi</code></li>
+</ol>
+<p><img src="images/B07-Bolu30_network.png" alt="/30 network kullanım örneği"><br>
+<em>Örnek /30 ağ kullanım şekli: Dummy Network</em><br>
+<em>Görsel kaynağı: <a href="https://www.computernetworkingnotes.com/ccna-study-guide/contiguous-and-discontiguous-networks-explained.html">https://www.computernetworkingnotes.com/ccna-study-guide/contiguous-and-discontiguous-networks-explained.html</a></em></p>
+<h3 id="ağ-hesapları-neden-yapılıyor">Ağ hesapları neden yapılıyor?</h3>
+<p>Eğer iki bilgisayar aynı ağda ise doğrudan 2. katmanda (MAC adresleri ile) haberleşebilirler. Farklı ağlarda iseler mutlaka kendi ağ geçitlerine gitmeleri gerekir.</p>
+<p><img src="images/B07-AgHesaplariAmaci.png" alt="Ag hesapları amacı iş akışı"><br>
+<em>A ile B aynı ağda mı? Sorusunun cevabını arıyoruz</em></p>
+<h3 id="ağ-maskesi-netmask">Ağ Maskesi (Netmask)</h3>
+<p>&ldquo;Alt ağ maskesi&rdquo; de denir Ağın kaçıncı bitten bölündüğü belirtir. IP adresi gibi 32 bitten oluşur. İkilik sistemde soldan itibaren <code>1</code>&lsquo;lerle başlar, sonra <code>0</code>&lsquo;larla devam eder. 1&rsquo;den 0&rsquo;a geçilen nokta, ağın bölündüğü kısımdır. Gündelik hayatta kolay olması için, onluk sistemde kullanılır.</p>
+<p>Ağ maskesinin temel görevleri:</p>
+<ol>
+<li>IP adresinde, <code>network ID</code> ile <code>host ID</code> kısımlarının hangi bitlerden ayrıldığını belirlemek.</li>
+<li>Ağın büyüklüğünü belirtmek</li>
+<li>Ağın nerede başladığı (ağ adresi) hesabında kullanmak</li>
+</ol>
+<p><strong>Örnek bazı maskeler:</strong>
+<img src="images/B07-Ornek_Maskeler.png" alt="Örnek maskeler">{width=&ldquo;600&rdquo;}</p>
+<p><img src="images/B07-maskeleme.png" alt="Maskeleme">{width=&ldquo;400&rdquo;}<br>
+<em>Görsel kaynağı: <a href="https://www.bestpickreports.com/blog/post/6-painting-hacks-with-tape/">https://www.bestpickreports.com/blog/post/6-painting-hacks-with-tape/</a></em></p>
+<p>!!! note
+IP adresi ile beraber, ağ maskesinin kullanılması zorunludur.</p>
+<p><img src="images/B07-maske_ag_boyutu.png" alt="Ağ büyüklüğü"></p>
+<p><img src="images/B07-IP_config.png" alt="Windows IP yapılandırması"><br>
+<em>Windows&rsquo;ta iki farklı yerden IP yapılandırması yapılabiliyor. Görsel kaynağı: <a href="https://pureinfotech.com/set-static-ip-address-windows-10/">https://pureinfotech.com/set-static-ip-address-windows-10/</a></em></p>
+<p><img src="images/B07-maske-tablo.png" alt="Farklı alt ağ maskelerinin etkisi"><br>
+<em>Görsel kaynağı: <a href="https://www.trance-cat.com/electrical-circuit-calculators/en/subnet-mask-calculator.php">https://www.trance-cat.com/electrical-circuit-calculators/en/subnet-mask-calculator.php</a></em></p>
+<h3 id="cidr-notasyonu">CIDR Notasyonu</h3>
+<p>Ağ maskesine alternatif olarak CIDR Notasyonu kullanılmaktadır. Bu gösterim şeklinde, IP adresinin sağına <code>/</code> işareti konulup kaçıncı bitten sonra bölündüğü bilgisi yazılır.</p>
+<p><strong>Örnekler:</strong></p>
+<ul>
+<li><code>192.168.1.75</code> IP adresli ve <code>255.255.255.0</code> ağ maskesine sahip bir cihazın CIDR notasyonu <code>192.168.1.75/24</code> şeklindedir.</li>
+<li><code>10.1.0.0</code> ve <code>255.0.0.0</code> ise <code>10.1.0.0/8</code> olarak gösterilir.</li>
+<li><code>10.9.8.0</code> ve <code>255.255.255.128</code> ise <code>10.9.8.0/25</code> şeklinde gösterilir. (<code>128</code> ikilik tabanda <code>10000000</code> şeklinde gösterildiğinden soldan itibaren 25 tane <code>1</code>, 7 tane de <code>0</code> vardır.)</li>
+</ul>
+<h3 id="ağ-adresi">Ağ adresi</h3>
+<p>Ağ maskesi herhangi bir IP adresi ile ikilik sistemde çarpılırsa (mantıksal <code>VE</code> işlemi) çıkan sonuç <strong>ağın adresi</strong>ni verir. Bu sayede, ağın nerede başladığı bulunmuş olur.</p>
+<p><img src="images/B07-maskeleme2.png" alt="Maskeleme"><br>
+<em>Görsel kaynağı: <a href="https://en.wikipedia.org/wiki/Mask_%28computing%29">https://en.wikipedia.org/wiki/Mask_%28computing%29</a></em></p>
+<p><strong>Örnek:</strong>  IP adresi <code>192.168.1.75</code> olsun. Alt ağ maskesi de <code>255.255.255.0</code> olsun. Bu ağın ağ adresini bulalım.</p>
+<p><img src="images/B07-Ornek-Ag_Adresi_Bulma.png" alt="Ağ adresi bulma">{width=&ldquo;500&rdquo;}</p>
+<h3 id="ağ-adresi-ve-yayın-adresinin-pratik-hesabı">Ağ adresi ve yayın adresinin pratik hesabı</h3>
+<p>IP adresinin nereden bölündüğünü biliyorsak; <strong>IP adresinde</strong> bu bitten sonrası <code>1</code> yapılırsa, <code>yayın adresi</code>ni buluruz. Aynı bitleri <code>0</code> yaptığımızda ise <code>ağ adresi</code>ni buluruz.</p>
+<p><img src="images/B07-Ornek-Kolay_Hesap.png" alt="Kolay hesap">{width=&ldquo;500&rdquo;}</p>
+<h3 id="ip-hesaplarında-formüller-ve-özet">IP hesaplarında formüller ve özet</h3>
+<ol>
+<li><strong>IP (v4) adresleri $32$ bitten oluşur</strong>. Bu bitler sekizer gruplu (oktet) olarak yazılır ve okunur. Örnek: <code>10.170.265.44</code>. IP adresinin her oktetinde 8 bit bulunduğundan, hiç bir oktet 255&rsquo;ten büyük olamaz. Yani az önce verdiğim IP adresi, bozuk bir IP adresidir.</li>
+<li>IP adresindeki $32$ bitin soldan itibaren $M$ tanesi ağı tanımlar. geri kalan $N$ tanesi de ($N=32-M$) hostları tanımlar. Bu iki bileşeni birbirinden ayırmanın iki yolu vardır:
+<ul>
+<li><strong>CIDR</strong> gösteriminde bölü işareti ( &ldquo;/&rdquo; ) kullanılır. örnek: <code>10.5.0.100/16</code></li>
+<li><strong>Maske</strong> ile gösteriminde M tane 1, N tane 0 olacak şekilde bitler ifade edilir. Sonra 10&rsquo;luk sisteme çevrilerek IP adresinin yanına yazılır. Örnek: <code>10.5.0.100 - 255.255.0.0</code></li>
+</ul>
+</li>
+<li>Bir <strong>ağda kaç IP</strong> olduğunu bulmak için, bölü işaretinden sonraki bitlerin sayısına bakılır. $N$ tane bit varsa, $2^N$ formülü ile ağdaki IP sayısı hesaplanır.</li>
+<li>Ağları alt ağlara bölmeye başlamadan önce mutlaka mevcut ağı tanımla. Nerede başlar? Nerede biter? Maskesi nedir? CIDR gösterimi nedir? Bu ağda kaç IP vardır?</li>
+<li>Bir ağın <strong>alt ağ maskesi</strong>ni bulmak için;
+<ul>
+<li>IP adresinde, bölü&rsquo;den önceki bitlerin tamamı <code>1</code> yapılır.</li>
+<li>IP adresinde, bölü&rsquo;den sonraki bitlerin tamamı <code>0</code> yapılır.</li>
+<li>Sonra 10&rsquo;luk sisteme çevrilir.</li>
+</ul>
+</li>
+<li>Bir ağın <strong>ağ adresi</strong>ni bulmak için;
+<ul>
+<li>IP adresinde bölü&rsquo;den sonraki bitlerin tamamı 0 yapılır. Sonra 10&rsquo;luk sisteme çevrilir.</li>
+</ul>
+</li>
+<li>Bir ağın <strong>yayın adresi</strong>ni bulmak için;
+<ul>
+<li>IP adresinde bölü&rsquo;den sonraki bitlerin tamamı 1 yapılır. Sonra 10&rsquo;luk sisteme çevrilir.</li>
+</ul>
+</li>
+<li>$/N$ şeklinde verilen bir ağı 2 alt ağa bölersek, yeni ağlar $/(N-1)$ olmuş olur. Yani bölü işareti 1 bit sağa kaymış olur. Örneğin, <code>/20</code> şeklinde bir ağı ikiye bölersek iki tane <code>/21</code> ağ oluşur. Benzer şekilde, $/N$ şeklindeki bir ağı dörde bölersek, 2 bit kaydırmalıyız. Yani <code>/20</code> şeklindeki ağ dörde bölünürse elimizde 4 tane <code>/22</code> ağ oluşur.</li>
+</ol>
+<h2 id="alt-ağlara-bölme">Alt Ağlara Bölme</h2>
+<p>IP adresi ve ağı temsil eden bit sayısı belirli olan bir ağ, birden fazla
+küçük ağlara bölünebilir. Alt ağa bölme işlemi alt ağ maskesinde bit
+kaydırılarak yapılır. /N şeklindeki bir ağ için; /(N+1) şeklinde 1 bitlik kaydırma yapılırsa, önceki ağ ikiye bölünmüş olur. 2 bit kaydırılırsa, 4&rsquo;e bölünmüş olur. Bu şekilde $2^n$ tane alt ağ bölme işlemi
+yapılabilir.</p>
+<p>!!! note &ldquo;Not:&rdquo;
+Çözüme geçmeden önce mutlaka bölünmemiş ağın analiz edilmesi gerekir. Başlangıç-bitiş adreslerini ve kaç IP adresi olduğunu belirlemeliyiz.</p>
+<hr>
+<h3 id="örnek-1-ikiye-bölme">Örnek-1: İkiye bölme</h3>
+<p>!!! question &ldquo;İkiye bölme&rdquo;
+10.0.0.0/24 ağını iki ayrı ağa bölünüz.</p>
+<p><strong>ANALİZ</strong></p>
+<ul>
+<li>Verilen ağ <code>/24</code> şeklindedir. Bunu ağ maskesi cinsinden yazmak istersek; 24 tane <code>1</code>, 8 tane <code>0</code> olur. Yani alt ağ maskesi <code>255.255.255.0</code> şeklindedir.</li>
+<li>Bu ağda hostları tanımlamak için 8 bit kullanılmıştır. Demek ki ağda $2^8$=<code>256</code> tane IP adresi vardır. İkiye böldüğümüzde <code>128</code> IP&rsquo;lik iki ayrı ağ oluşacaktır.</li>
+<li>Ana ağın başlangıç noktasını belirlemek için ağ adresini bulmalıyız. Bu ağda ağ adresi <code>10.0.0.0</code> IP adresidir.</li>
+<li>Ana ağın son IP adresi ise yayın adresidir. Bunu hesaplarsak, <code>10.0.0.255</code> buluruz.</li>
+</ul>
+<p><img src="images/B07-IP_adresi_cetveli-24.png" alt="IP adres aralığı"><br>
+<em>Görsel: IP adres aralığı. Bölünmeden önceki hali</em></p>
+<p><strong>ÇÖZÜM</strong></p>
+<blockquote>
+<ul>
+<li>Ana ağın maskesini ikilik sistemde <code>11111111.11111111.11111111.00000000</code> şeklinde yazabiliriz.</li>
+<li><code>24.</code> bitten bölünmüş olan ağda 1 bit kaydırma yaparsak; <code>25 tane 1</code>, <code>7 tane 0</code> olacaktır. Bu durumda ana ağı ikiye bölmüş oluruz. Her bir alt ağda $2^7$=<code>128</code> tane IP adresi olur.</li>
+<li>Ağ bölündükten sonra 1. alt ağın başlangıç adresi (ağ adresi), ana ağın ağ adresi ile aynı olacaktır. Buna göre tabloyu oluşturabiliriz.</li>
+</ul>
+<table>
+  <thead>
+      <tr>
+          <th></th>
+          <th>Ağ adresi</th>
+          <th>Yayın adresi</th>
+          <th>Ağ maskesi</th>
+          <th>IP sayısı</th>
+          <th>Host sayısı</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>1. ağ</td>
+          <td>10.0.0.0/25</td>
+          <td>10.0.0.127</td>
+          <td>255.255.255.128</td>
+          <td>128</td>
+          <td>126</td>
+      </tr>
+      <tr>
+          <td>2. ağ</td>
+          <td>10.0.0.128/25</td>
+          <td>10.0.0.255</td>
+          <td>255.255.255.128</td>
+          <td>128</td>
+          <td>126</td>
+      </tr>
+  </tbody>
+</table>
+<p><img src="images/B07-IP_adresi_cetveli-25.png" alt="IP adres aralığı"><br>
+<em>Görsel: IP adres aralığı. İkiye bölünmüş hali</em></p>
+</blockquote>
+<hr>
+<h3 id="örnek-2-dörde-bölme">Örnek-2: Dörde bölme</h3>
+<p>!!! question &ldquo;Dörde bölme&rdquo;
+10.9.6.200/25 şeklinde verilen bir IP adresi var. Bu IP adresinin bulunduğu ağı, 4 ayrı alt ağa bölünüz.</p>
+<p><strong>ANALİZ</strong></p>
+<ul>
+<li><strong>Alt ağ maskesi:</strong> Verilen ağ <code>/25</code> şeklindedir. Bunu ağ maskesi cinsinden yazmak istersek; 25 tane <code>1</code>, 7 tane <code>0</code> olur. Yani alt ağ maskesi <code>255.255.255.128</code> şeklindedir. Bunu dörde böldüğümüzde, <code>/27</code> şeklinde 4 tane alt ağ oluşacaktır.</li>
+<li><strong>Ağdaki IP sayısı:</strong> Bu ağda hostları tanımlamak için 7 bit kullanılmıştır. Demek ki ağda $2^7$=<code>128</code> tane IP adresi vardır. Dörde böldüğümüzde <code>32</code> IP&rsquo;lik dört ayrı ağ oluşacaktır.</li>
+<li><strong>Ağ adresi:</strong> Ana ağın başlangıç noktasını belirlemek için, IP adresindeki 25. bitten sonrasını 0 yaparsak &ldquo;10.9.6.(1<font color='blue'>0000000</font>)<del>2</del>&rdquo; olur. Bunu onluk olarak yazarsak, ağ adresini <code>10.9.6.128</code> şeklinde buluruz.</li>
+<li><strong>Yayın adresi:</strong> Ana ağın son IP adresini hesaplamak için 25. bitten sonrasını 1 yaparsak &ldquo;10.9.6.(1<font color='blue'>1111111</font>)<del>2</del>&rdquo; olur. Bunu onluk olarak yazarsak, <code>10.9.6.255</code> buluruz.</li>
+</ul>
+<p><img src="images/B07-IP_adresi_cetveli-soru2-25.png" alt="IP adres aralığı"><br>
+<em>Görsel: IP adres aralığı. Bölünmeden önceki hali</em></p>
+<p><strong>ÇÖZÜM</strong></p>
+<blockquote>
+<ul>
+<li><code>25</code>. bitten bölünmüş olan ağda <code>2</code> bit kaydırma yaparsak; ağı dörde bölmüş oluruz (2^2^=4). Alt ağların maskesinde; 27 tane 1, 5 tane 0 olacaktır. Bu durumda ana ağı dörde bölmüş oluruz. Her bir alt ağda 32 tane IP adresi olur.</li>
+<li>Ağ bölündükten sonra 1. alt ağın başlangıç adresi (ağ adresi), ana ağın ağ adresi ile aynı olacaktır. Buna göre tabloyu oluşturabiliriz.</li>
+<li>İlk ağın ilk IP adresinden itibaren, <code>32</code> ekleyerek devam edersek, bütün alt ağların ağ adreslerini bulabiliriz.</li>
+</ul>
+</blockquote>
+<blockquote>
+<table>
+  <thead>
+      <tr>
+          <th></th>
+          <th>Ağ adresi</th>
+          <th>Yayın adresi</th>
+          <th>Ağ maskesi</th>
+          <th>IP sayısı</th>
+          <th>Host sayısı</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>1. ağ</td>
+          <td>10.9.6.128/27</td>
+          <td>10.9.6.159</td>
+          <td>255.255.255.224</td>
+          <td>32</td>
+          <td>30</td>
+      </tr>
+      <tr>
+          <td>2. ağ</td>
+          <td>10.9.6.160/27</td>
+          <td>10.9.6.191</td>
+          <td>255.255.255.224</td>
+          <td>32</td>
+          <td>30</td>
+      </tr>
+      <tr>
+          <td>3. ağ</td>
+          <td>10.9.6.192/27</td>
+          <td>10.9.6.223</td>
+          <td>255.255.255.224</td>
+          <td>32</td>
+          <td>30</td>
+      </tr>
+      <tr>
+          <td>4. ağ</td>
+          <td>10.9.6.224/27</td>
+          <td>10.9.6.255</td>
+          <td>255.255.255.224</td>
+          <td>32</td>
+          <td>30</td>
+      </tr>
+  </tbody>
+</table>
+<p><img src="images/B07-IP_adresi_cetveli-soru2-27.png" alt="IP adres aralığı"><br>
+<em>Görsel: IP adres aralığı. Bölündükten sonra</em></p>
+</blockquote>
+<hr>
+<h3 id="örnek-3-büyük-ağları-bölme">Örnek-3: Büyük ağları bölme</h3>
+<p>!!! question &ldquo;Büyük ağları bölme&rdquo;
+192.168.1.100/16 ağını 8 alt ağa bölün. İlk ve son alt ağlar için şunları hesaplayın:<br>
+- Ağ adresi<br>
+- Yayın adresi
+- Alt ağ maskesi</p>
+<p><strong>ANALİZ</strong></p>
+<ul>
+<li><strong>Alt ağ maskesi:</strong> Verilen ağ <code>/16</code> şeklindedir. Bunu ağ maskesi cinsinden yazmak istersek; 16 tane <code>1</code>, 16 tane <code>0</code> olur. Yani alt ağ maskesi <code>255.255.0.0</code> şeklindedir. Bunu sekize böldüğümüzde, <code>/19</code> şeklinde 8 tane alt ağ oluşacaktır.</li>
+<li><strong>Ağdaki IP sayısı:</strong> Bu ağda hostları tanımlamak için 16 bit kullanılmıştır. Demek ki ağda $2^16$=<code>65536</code> tane IP adresi vardır. Sekize böldüğümüzde <code>8192</code> IP&rsquo;lik sekiz ayrı ağ oluşacaktır.</li>
+<li><strong>Ağ adresi:</strong> Ana ağın başlangıç noktasını belirlemek için, IP adresindeki 16. bitten sonrasını 0 yaparsak <code>192.168.0.0</code> olur.</li>
+<li><strong>Yayın adresi:</strong> Ana ağın son IP adresini hesaplamak için 16. bitten sonrasını 1 yaparsak <code>192.168.255.255</code> olur.</li>
+</ul>
+<p><img src="images/B07-IP_adresi_cetveli-soru3-16.png" alt="IP adres aralığı"><br>
+<em>Görsel: IP adres aralığı. Bölünmeden önceki hali</em></p>
+<p>!!! note &ldquo;Not:&rdquo;
+Küçük ağlarda alt ağları hesaplamak için, örneğin 32&rsquo;şer ilerleyerek kolayca hesaplayabiliyoruz. Ancak büyük ağlarda 8192 ekleyerek gitmek çok kolay olmayacak. Bu örneğin öncekilerden farklı yanı budur. Aşağıdaki çözüme dikkat ediniz.</p>
+<p><strong>ÇÖZÜM</strong></p>
+<blockquote>
+<ul>
+<li><code>16</code>. bitten bölünmüş olan ağda <code>3</code> bit kaydırma yaparsak; ağı sekize bölmüş oluruz (2^3^=8). Alt ağların maskesinde; 19 tane 1, 13 tane 0 olacaktır. Bu durumda ana ağı sekize bölmüş oluruz. Her bir alt ağda 8192 tane (2^13^) IP adresi olur.</li>
+<li>Ağ bölündükten sonra <strong>1. alt ağın başlangıç adresi</strong> (ağ adresi), ana ağın ağ adresi ile aynı olacaktır: <code>192.168.0.0</code></li>
+<li><strong>Son alt ağın yayın adresi</strong> de ana ağın yayın adresi ile aynı olacaktır: <code>192.168.255.255</code></li>
+<li>Birinci alt ağın yayın adresini bulmak için, bu alt ağ içindeki herhangi bir IP adresini örnek olarak alıp, 19. bitten sonrasını 1 yapabiliriz. Elimizde zaten bu alt ağdan bir IP adresi var. 192.168.0.0 IP adresi hem bölünmemiş ana ağın, hem de bölündükten sonraki ilk alt ağın bir parçasıdır. Eğer /16 olarak düşünülürse, ana ağın bir parçası olarak hesaplanabilir. /19 olarak düşündüğümüzde ise 8192 IP adresine sahip olan 1. alt ağa ait bir IP adresidir.  192.168.0.0 IP adresinin 19. bitten sonrasını 1 yaparsak <strong>birinci alt ağın yayın adresi</strong>ni buluruz:<br>
+192.168.(000<font color="blue">11111.11111111</font>)<del>2</del> = <code>192.168.31.255</code></li>
+<li>Üstteki maddeye benzer şekilde; son alt ağdan  1 IP adresini alıp bunun ağ adresini (/19 olarak) hesaplarsak, son alt ağın ağ adresini bulmuş oluruz. Bu nedenle son alt ağa ait olan 192.168.255.255 IP adresinin 19. bitten sonrasını 0 yaparsak <strong>son alt ağın ağ adresi</strong>ni buluruz:<br>
+192.168.(111<font color="blue">00000.00000000</font>)<del>2</del> = <code>192.168.224.0</code></li>
+<li>Yeni oluşan küçük ağların alt ağ maskesini hesaplamak için /19 olan ifadeyi ikilik sistemde yazmalıyız:
+(11111111.11111111.111<font color="blue">00000.00000000</font>)<del>2</del> = <code>255.255.224.0</code></li>
+</ul>
+</blockquote>
+<blockquote>
+<p><img src="images/B07-IP_adresi_cetveli-soru3-19.png" alt="IP adres aralığı"><br>
+<em>Görsel: IP adres aralığı. Bölündükten sonra</em></p>
+</blockquote>
+<blockquote>
+<p>Görsel üzerinde siyah ile işaretlenen IP adresleri zaten ilk analizde bulunmuştu. Mavi ile işaretlenenler, soruda istenen ve çözümde bulduğumuz IP adresleri. Yeşil ile işaretlenenler soruda istenmiyordu ama birkaç tanesini göstermek istedim şekil üzerinde de. Soruda istenen verileri yeniden tablo halinde yazalım:</p>
+</blockquote>
+<blockquote>
+<table>
+  <thead>
+      <tr>
+          <th></th>
+          <th>Ağ adresi</th>
+          <th>Yayın adresi</th>
+          <th>Ağ maskesi</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>1. ağ</td>
+          <td>192.168.0.0/19</td>
+          <td>192.168.31.255</td>
+          <td>255.255.224.0</td>
+      </tr>
+      <tr>
+          <td>8. ağ</td>
+          <td>192.168.224.0/19</td>
+          <td>192.168.255.255</td>
+          <td>255.255.224.0</td>
+      </tr>
+  </tbody>
+</table>
+</blockquote>
+<hr>
+<h3 id="örnek-4-farklı-büyüklüklerde-alt-ağlar">Örnek-4: Farklı büyüklüklerde alt ağlar</h3>
+<p>!!! question &ldquo;Farklı büyüklüklerde alt ağlar&rdquo;
+Bir şirkete 192.168.100.0/24 şeklinde IP aralığı tahsis edilmiştir. Şekilde sistem yöneticisi ağdaki aşırı yayın trafiğinin sorun çıkardığını düşünerek ağı alt ağlara bölmek istiyor. Birimlerin PC sayısı aşağıdaki gibidir.</p>
+<pre><code>Teknik birim=70, Pazarlama=40, Muhasebe=20, İdari birim=25
+</code></pre>
+<p><strong>ANALİZ</strong></p>
+<ul>
+<li><strong>Alt ağ maskesi:</strong> Verilen ağ <code>/14</code> şeklindedir. Bunu ağ maskesi cinsinden yazmak istersek; <code>255.255.0.0</code> şeklindedir.</li>
+<li><strong>Ağdaki IP sayısı:</strong> Ağda $2^8$=<code>256</code> tane IP adresi vardır.</li>
+<li><strong>Ağ adresi:</strong> IP adresindeki 24. bitten sonrasını 0 yaparsak <code>192.168.100.0/24</code> olur.</li>
+<li><strong>Yayın adresi:</strong> Ana ağın son IP adresini hesaplamak için 16. bitten sonrasını 1 yaparsak <code>192.168.100.255</code> olur.</li>
+<li>Her birim için 2^n^ formülüne göre optimum ağ büyüklüklerini yazalım:<br>
+Teknik: 2^7^ = 128<br>
+Pazarlama : 2^6^ = 64<br>
+Muhasebe: 2^5^ = 32<br>
+İdari: 2^5^ = 32</li>
+<li>Ağları alt ağlara bölerken iki eşit parçaya bölündüğünü biliyoruz. Burada ise farklı boyutlarda ağ ihtiyacı var. Normalde bu tarz bir uygulama pek olmamaktadır. Ancak verilen soru özellikle hazırlanmıştır. Önce ağı ikiye bölerek 2x128 ağ yapılabilir. Sonra bu alt ağlardan birisi yeniden ikiye bölünerek 128+64+64 şeklinde 3 ağ yapılabilir. BU 64&rsquo;lerden birisi bir daha ikiye bölünürse 128+64+32+32 şeklinde 4 tane alt ağ elde edebiliriz. Bu da tam örneğe uygun hale gelmektedir.</li>
+</ul>
+<p><img src="images/B07-IP_adresi_cetveli-soru4.png" alt="Bölündükten sonraki durum"><br>
+<em>Görsel: bölünme sonrası durum</em></p>
+<p><strong>ÇÖZÜM</strong></p>
+<blockquote>
+<p>Çözümü size bırakıyorum<a href="https://gist.github.com/ozalpmurat/866b27e515129c098757d9fb0954f5f7">.</a></p>
+</blockquote>
+<hr>
+<h3 id="çalışma-soruları">Çalışma soruları</h3>
+<ol>
+<li>/17 şeklinde gösterilen ağın maskesi nedir?</li>
+<li>IP adresi 10.10.0.0 ve alt ağ maskesi 255.255.0.0 olan bir bilgisayarın bulunduğu ağda kaç IP olabilir?</li>
+<li>255.255.255.224 şeklindeki alt ağ maskesi olan bir ağda kaç host olabilir?</li>
+<li>192.168.1.0/8 ağını ikiye bölün.</li>
+<li>172.16.172.220/26 ağını ikiye bölün.</li>
+<li>10.0.0.0/8 ağını 16&rsquo;ya bölün. Sadece ilk alt ağ için ağ adresi, yayın adresi, alt ağ maskesi değerlerini hesaplayın.</li>
+<li>10.0.0.0/29 ağını ikiye bölün.</li>
+<li>10.50.100.200/25 şeklinde IP adresi tahsis edilmiş bir bilgisayarın ağ adresi ve yayın adresi nedir?</li>
+</ol>
+<h2 id="ağ-geçidi-ip-adresleri">Ağ Geçidi IP Adresleri</h2>
+<p><img src="images/B07-Ag_gecidi_01.png" alt="Ağ geçidi"><br>
+<em>Görsel: Windows bilgisayarda ağ geçidi IP adresi</em></p>
+<p>Aynı ağdaki bilgisayarlar, kendi aralarında 2. katmanda MAC adresleri ile haberleşirler. Farklı bir ağdaki IP adresi ile iletişim kurmak istediklerinde, ilk gitmeleri gereken yer, kendi ağ geçidi olarak bildikleri IP adresidir. Ağ geçidi, bir ağdaki bilgisayarların diğer ağlara gidebilmesi için geçmeleri gereken kapıya denir.</p>
+<p>Genellikle her ağda yalnızca 1 tane ağ geçidi olur. Bu da IP adresleri ile beraber bilgisayarlara otomatik olarak gönderilir. Özel durumlarda ağlarda birden fazla ağ geçidi olabilir. Bu tarz durumlarda hangi hedeflere giderken hangi ağ geçidinden geçmesi gerektiğini belirten &ldquo;yönlendirme tablosu&rdquo; kullanılır.</p>
+<p>Her ağ için; ilk IP adresinin ağ adresi, son IP adresinin yayın adresi olduğunu
+biliyoruz. Kural olmamakla birlikte, genel teamüllere göre, ağ adresinden
+sonraki ilk IP adresi (kullanılabilecek ilk host adresi) ağ geçidi olarak
+belirlenir.</p>
+<p>!!! note &ldquo;Ağ geçidi IP adresi&rdquo;
+Ağ geçidi IP adresi, her bir ağın doğrudan bağlı olduğu yönlendirici arayüzünde (interface, ağ arabirimi, port, ethernet kartı, NIC[<em>Network Interface Card</em>]) tanımlı olan IP adresi olmak zorundadır.</p>
+<p>Yukarıdaki örnek için ağ geçidi bilgileri aşağıdaki görselde verilmiştir. Her ağın kullanılabilir ilk host adresi &ldquo;ağ geçidi&rdquo; IP adresi olarak yönlendiricinin ilgili bacağına (NIC) verilmiştir. Yönlendiricinin WAN bacağı ise internet bağlantısı olarak kullanılmaktadır. Bu bacakta 256 IP adresi tanımlıdır.
+<img src="images/B07-Ag_gecidi_03.png" alt="Ağ geçidi örneği"><br>
+<em>Görsel: Önceki örneğin ağ bilgileri</em></p>
+<p>Aşağıdaki görselde, Cisco yönlendiricilerde bir bacağa (NIC, Ethernet kartı, port) IP adresinin nasıl verildiği görülmektedir.  Görselde verilen yönlendiricide iki NIC vardır: <code>FastEthernet 0/1</code> ve <code>FastEthernet 1/1</code> şeklinde. Bu iki interface&rsquo;e IP adresi verilebilmesi için yapılması gereken konfig te aynı görselin üst kısmındaki metinlerde verilmiştir.<br>
+<img src="images/B07-Ag_gecidi_04.png" alt="Ağ geçidi örneği"><br>
+<em>Görsel kaynağı: <a href="https://www.flackbox.com/cisco-basic-router-switch-configuration">https://www.flackbox.com/cisco-basic-router-switch-configuration</a></em></p>
+<p>Aşağıdaki görselde kurumlarda güncel durumda kullanılan standart bir topoloji verilmiştir. Artık bulut tabanlı çözümlere geçilmeye başladığı için birçok kurumda fiziksel sunucu bile bulunmamaktadır. Ancak kendi veri merkezi olan ve sunucusu olan kurumlar bu tarz bir yapı kullanmaktadır. Bu görsele ilaveten istenirse; IPS, WAF, traffic shaper, NAC, vb. birçok sistem eklenebilir. Ancak sade olması için minimal çizim yapılmıştır. Görselde birkaç noktayı vurgulayabiliriz:</p>
+<ol>
+<li>Güvenlik duvarının 3 bacağı (<em>interface, NIC, port, Ethernet kartı. Hepsi aynı anlamda.</em>) var: LAN, WAN ve DMZ. İstenirse bu bölgelerin sayısı arttırılabilir.</li>
+<li>Hem LAN&rsquo;lar hem de VLAN&rsquo;lar kullanılıyor.</li>
+<li>VLAN&rsquo;lar omurga anahtarında oluşturulmuş. Her VLAN&rsquo;ın bir interface&rsquo;i (sanal NIC) var. Bu interface&rsquo;lere IP adresi verilmiş. Her VLAN&rsquo;daki her bilgisayarın da ağ geçidi bu IP adresleri olarak kullanılıyor.</li>
+<li>Herhangi bir VLAN veya LAN&rsquo;da bir PC IP almak istediğinde, &ldquo;Ortamda DHCP sunucusu var mı?&rdquo; (<code>discovery</code>) diye bir broadcast mesajı gönderiyor. Bu mesaj sadece kendi ağındaki IP&rsquo;lere gidiyor. Bu IP&rsquo;lere kendi ağ geçidi de dahil. Ağ geçidi olan cihaz da (<em>bu topoloji için omurga anahtarı</em>) bu mesajı alıp DHCP sunucuya aktarıyor. Gelen cevabı (<code>offer</code>) ilgili PC&rsquo;ye geri gönderiyor. Bir IP alma isteğinin, başka bir ağdaki sunucuya iletilmesi işlemine ==DHCP relay== denir. DHCP relay işlemini; anahtar, yönlendirici ya da ağdaki herhangi bir PC yapabilir.</li>
+<li>Sunucu bölgesinde otomatik IP kullanılmayabilir. Elle yönetmek çok zor olmaz, hatta &ldquo;elle IP vermek&rdquo; hataları da azaltabilir. Ancak kullanıcı bilgisayarlarında her zaman otomatik IP kullanırız.</li>
+<li>DHCP sunucusuna bir &ldquo;IP isteği&rdquo; mesajı geldiğinde, sunucu bu mesaja 4 temel veri içeren bir cevap döndürür: IP adresi, alt ağ maskesi, ağ geçidi, DNS sunucu IP adresi. İstenirse bunlara ilave başka veriler de gönderilebilir: NTP server, TFTP server, vb.</li>
+<li>Evlerde kullandığımız xDSL modemler buradaki bir çok işi tek başına yapıyor: Protokol çevirme, yönlendirme, NAT, güvenlik duvarı, switching, Wifi Access point, traffic shaping, vb.</li>
+</ol>
+<p><img src="images/B07-Ag_gecidi_ve_GenelTopoloji.png" alt="Güncel ağ topolojisi"><br>
+<em>Kurumlarda kullanılan güncel topoloji</em></p>
+<p>Aşağıdaki görselde Cisco cihazlarda yapılan bir DHCP-relay işlemi gösterilmiştir. Görseldeki 50.0.0.10 IP adresi, o network&rsquo;ün DHCP server IP adresidir.</p>
+<p><img src="images/B07-Ag_gecidi_DHCP_relay.png" alt="Cisco DHCP relay"><br>
+<em>Görsel: Cisco DHCP relay işlemi</em></p>
+<h2 id="iki-bilgisayar-aynı-ağda-mı">İki Bilgisayar Aynı Ağda Mı?</h2>
+<p>!!! note &ldquo;İki bilgisayar aynı ağda mı?&rdquo;
+A bilgisayarı; iletişim kurmak istediği B bilgisayarı ile aynı ağda olup olmadığını anlamak için, B nin IP adresiyle kendi ağ maskesini çarpar. Çıkan sonucu kendi ağ adresiyle karşılaştırır.</p>
+<h3 id="örnek-5">Örnek-5</h3>
+<p>!!! question &ldquo;Örnek-5&rdquo;
+10.0.0.127/24 ve 10.0.0.128/24 IP adreslerinin, birbirleri ile haberleşebilmek için ağ geçidine ihtiyaçları var mıdır?</p>
+<p>A&rsquo;nın B ile haberleşmesi :</p>
+<hr>
+<p>B&rsquo;nin IP adresi        10.0.0.128
+A&rsquo;nın ağ maskesi   x   10.0.0.128
+10.0.0.0</p>
+<hr>
+<p>Çıkan sonuç A&rsquo;nın ağ adresiyle aynı olduğundan haberleşirler.</p>
+<p>A&rsquo;nın C ile haberleşmesi :</p>
+<hr>
+<p>C&rsquo;nin IP adresi        10.0.0.254
+A&rsquo;nın ağ maskesi   x   10.0.0.128
+10.0.0.128</p>
+<hr>
+<p>Çıkan sonuç A&rsquo;nın ağ adresiyle aynı olmadığından haberleşemezler.</p>
+
+
+        
+          <div class="blog-tags">
+            
+              
+              <a href="http://localhost:1313/tags/a%C4%9F/">ağ</a>&nbsp;
+            
+              
+              <a href="http://localhost:1313/tags/ip/">ip</a>&nbsp;
+            
+              
+              <a href="http://localhost:1313/tags/alt-a%C4%9F/">alt-ağ</a>&nbsp;
+            
+          </div>
+        
+
+        
+
+        
+      </article>
+
+      
+
+
+      
+
+    </div>
+  </div>
+</div>
+
+      
+    <div class="page-meta">
+  
+  
+</div>
+
+
+  <footer>
+  <div class="container">
+    
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <ul class="list-inline text-center footer-links">
+          
+          
+        </ul>
+        <p class="credits copyright text-muted">
+          
+
+          &nbsp;&bull;&nbsp;&copy;
+          
+            2026
+          
+
+          
+            &nbsp;&bull;&nbsp;
+            <a href="http://localhost:1313/">My New Hugo Site</a>
+          
+        </p>
+        
+        <p class="credits theme-by text-muted">
+          <a href="https://gohugo.io">Hugo v0.159.2</a> powered &nbsp;&bull;&nbsp; Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapted from <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          
+        </p>
+      </div>
+    </div>
+  </div>
+</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js" integrity="sha384-cMkvdD8LoxVzGF/RPUKAcvmm49FQ0oxwDF3BGKtDXcEc+T1b2N+teh/OJfpU0jr6" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous" onload="renderMathInElement(document.body);"></script>
+<script src="https://code.jquery.com/jquery-3.7.0.slim.min.js" integrity="sha384-w5y/xIeYixWvfM+A1cEbmHPURnvyqmVg5eVENruEdDjcyRLUSNej7512JQGspFUr" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+
+<script src="http://localhost:1313/js/main.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe.min.js" integrity="sha384-QELNnmcmU8IR9ZAykt67vGr9/rZJdHbiWi64V88fCPaOohUlHCqUD/unNN0BXSqy" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe-ui-default.min.js" integrity="sha384-m67o7SkQ1ALzKZIFh4CiTA8tmadaujiTa9Vu+nqPSwDOqHrDmxLezTdFln8077+q" crossorigin="anonymous"></script><script src="http://localhost:1313/js/load-photoswipe.js"></script>
+
+
+
+
+
+
+
+
+
+
+    
+  </body>
+</html>
+

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>B09s on My New Hugo Site</title>
+    <link>http://localhost:1313/b09/</link>
+    <description>Recent content in B09s on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 03 May 2024 00:00:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/b09/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bilgisayar Ağları Modelleme</title>
+      <link>http://localhost:1313/b09/09-benzetim/</link>
+      <pubDate>Fri, 03 May 2024 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/b09/09-benzetim/</guid>
+      <description>&lt;h1 id=&#34;bilgisayar-ağları-modelleme&#34;&gt;Bilgisayar Ağları Modelleme&lt;/h1&gt;&#xA;&lt;p&gt;Bu başlıkta simülatör ve emülatör kavramları açıklanmaya çalışılıp örnek&#xA;uygulamalar verilecektir.&lt;/p&gt;&#xA;&lt;h2 id=&#34;simülatör--emülatör&#34;&gt;Simülatör &amp;amp; Emülatör&lt;/h2&gt;&#xA;&lt;p&gt;Bilgisayar üzerinde bir ağı modellemek için; simülatör ve emülatör&#xA;şeklinde iki tür program kullanılmaktadır:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Simülatör&lt;/strong&gt;: Gerçek ortamdaki sistemler ile (çok benzese de) birebir&#xA;aynı şekilde çalışmaz. Uçuş simülatörleri buna örnek gösterilebilir.&#xA;Gerçek sistemlerde kullanılan donanımların üzerindeki yazılımlar bunda&#xA;kullanılmaz, simülatörlerde kullanılan sanal cihazlarda özel&#xA;geliştirilmiş ve kısıtlı yazılımlar çalışır. Ayrık zamanda çalışır:&#xA;gerçek hayatta binlerce saat sürecek bir işlem 1 saniyede yapılabilir;&#xA;gerçek hayatta 1ms içerisinde biten bir eylem saniyelerce sürecek&#xA;şekilde yavaşlatılabilir.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

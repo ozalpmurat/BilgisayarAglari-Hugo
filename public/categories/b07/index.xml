@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>B07 on My New Hugo Site</title>
+    <link>http://localhost:1313/categories/b07/</link>
+    <description>Recent content in B07 on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 20 Jun 2025 00:00:00 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/b07/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>İnternet Protokolü - IP</title>
+      <link>http://localhost:1313/b07/07-ip_hesap/</link>
+      <pubDate>Fri, 20 Jun 2025 00:00:00 +0300</pubDate>
+      <guid>http://localhost:1313/b07/07-ip_hesap/</guid>
+      <description>&lt;h1 id=&#34;internetin-protokolü-ip&#34;&gt;İnternet&amp;rsquo;in Protokolü: IP&lt;/h1&gt;&#xA;&lt;p&gt;Bu bölümdeki içeriği anlattığım bir video var. Alt ağlara bölme konusuna kadar anlatmıştım. İsteyenler videodan da faydalanabilir: &lt;a href=&#34;https://www.youtube.com/embed/e9-lU0aXz1g&#34;&gt;https://www.youtube.com/embed/e9-lU0aXz1g&lt;/a&gt;&#xA;&lt;img src=&#34;https://www.youtube.com/embed/e9-lU0aXz1g&#34; alt=&#34;type:video&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;genel-bilgiler&#34;&gt;Genel Bilgiler&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;images/B07-IP_Version.png&#34; alt=&#34;a&#34;&gt;{width=&amp;ldquo;300&amp;rdquo;}&lt;/p&gt;&#xA;&lt;p&gt;IPv4 adresleri tükendiği için, artık IPv6 adresleri dağıtılmaktadır. Uzunca bir süre daha ikisini birlikte kullanmak zorundayız.&lt;/p&gt;&#xA;&lt;p&gt;IPv4 adresleme sisteminde $2^{32}$ IP adresi kullanılabilirken, IPv6 adreslemesinde $2^{128}$ adet IP adresi kullanılabilmektedir. Aşağıda bu iki sayı açık olarak yazılmıştır:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;IPv4 adres sayısı&lt;/strong&gt;: $4.294.967.296$ (yaklaşık 4,3 milyar)&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;IPv6 adres sayısı&lt;/strong&gt;: $340.282.366.920.938.463.463.374.607.431.768.211.456$&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Bu ders içerisinde IP ifadesi her kullanıldığında, IPv4 anlaşılmalıdır.&lt;/strong&gt; Bu ders açısından ikisi arasındaki en önemli fark; birisinin 32, diğerinin ise 128 bit olmasıdır. IP hesaplamaları tamamen aynıdır. Hesap mantığını anlamak için v4 hesapları -&lt;em&gt;kısa olduğu için&lt;/em&gt;- daha iyi olacaktır. Sonrasında aynı hesapları v6&amp;rsquo;da da yapabilirsiniz.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
